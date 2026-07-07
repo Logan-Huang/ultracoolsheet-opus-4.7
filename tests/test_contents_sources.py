@@ -7,7 +7,7 @@ from sqlalchemy import or_
 
 def test_sources(db):
     n_sources = db.query(db.Sources).count()
-    assert n_sources == 0, f"Found {n_sources} sources, expected 0 (empty database)"
+    assert n_sources == 3890, f"Found {n_sources} sources, expected 3890 (UltracoolSheet Main.csv)"
 
 
 def test_coordinates(db):

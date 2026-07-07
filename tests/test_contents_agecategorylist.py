@@ -13,8 +13,8 @@ def test_agecategorylist_table_exists(db):
 
 
 def test_agecategorylist_count(db):
-    """Fresh database should have 0 entries in AgeCategoryList."""
+    """AgeCategoryList populated from UltracoolSheet - AgeValues.csv."""
     n_entries = db.query(db.AgeCategoryList).count()
-    assert n_entries == 0, (
-        f"Found {n_entries} entries in AgeCategoryList, expected 0 (empty database)"
+    assert n_entries == 286, (
+        f"Found {n_entries} entries in AgeCategoryList, expected 286 (from AgeValues.csv)"
     )

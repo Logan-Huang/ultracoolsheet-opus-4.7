@@ -13,8 +13,8 @@ def test_morphology_table_exists(db):
 
 
 def test_morphology_count(db):
-    """Fresh database should have 0 entries in Morphology."""
+    """Morphology is not populated by UltracoolSheet (no shape/ellipticity data)."""
     n_entries = db.query(db.Morphology).count()
     assert n_entries == 0, (
-        f"Found {n_entries} entries in Morphology, expected 0 (empty database)"
+        f"Found {n_entries} entries in Morphology, expected 0 (not populated)"
     )

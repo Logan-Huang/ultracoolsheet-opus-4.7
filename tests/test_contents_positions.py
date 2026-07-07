@@ -13,8 +13,9 @@ def test_positions_table_exists(db):
 
 
 def test_positions_count(db):
-    """Fresh database should have 0 entries in Positions."""
+    """Positions is not populated by UltracoolSheet (per-survey positions available
+    in Main.csv were deferred; adopted coords live on Sources)."""
     n_entries = db.query(db.Positions).count()
     assert n_entries == 0, (
-        f"Found {n_entries} entries in Positions, expected 0 (empty database)"
+        f"Found {n_entries} entries in Positions, expected 0 (not populated)"
     )
