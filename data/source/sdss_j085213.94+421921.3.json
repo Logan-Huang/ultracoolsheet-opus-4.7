@@ -1,0 +1,468 @@
+{
+    "Sources": [
+        {
+            "source": "SDSS J085213.94+421921.3",
+            "ra_deg": 133.0582,
+            "dec_deg": 42.3226,
+            "epoch_year": 2000.0,
+            "equinox": "J2000",
+            "reference": "West08",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "ModeledParameters": [
+        {
+            "model": "BANYAN_Sigma",
+            "parameter": "banyan_sigma_max_prob_young",
+            "value": 0.0,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "",
+            "comments": null,
+            "reference": "UCS_24",
+            "adopted": false
+        },
+        {
+            "model": "Gaia",
+            "parameter": "RUWE_Gaia",
+            "value": 1.052,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "",
+            "comments": null,
+            "reference": "Gaia23",
+            "adopted": false
+        },
+        {
+            "model": "Gaia",
+            "parameter": "nep_Gaia",
+            "value": 16.0,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "",
+            "comments": null,
+            "reference": "Gaia23",
+            "adopted": false
+        },
+        {
+            "model": "UCS_BANYAN",
+            "parameter": "age",
+            "value": 2.5,
+            "error": null,
+            "error_upper": 4.3,
+            "error_lower": 2.0,
+            "unit": "Gyr",
+            "comments": "age_category=Field",
+            "reference": "UCS_24",
+            "adopted": true
+        },
+        {
+            "model": "UCS_parallax",
+            "parameter": "distance_plx",
+            "value": 59.5,
+            "error": 2.1,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "pc",
+            "comments": null,
+            "reference": "UCS_24",
+            "adopted": false
+        },
+        {
+            "model": "UCS_photometric",
+            "parameter": "distance",
+            "value": 59.5,
+            "error": 2.1,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "pc",
+            "comments": "dist_plx_formula",
+            "reference": "UCS_24",
+            "adopted": true
+        },
+        {
+            "model": "UCS_photometric",
+            "parameter": "distance_J_2MASS",
+            "value": 63.9,
+            "error": 11.4,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "pc",
+            "comments": null,
+            "reference": "UCS_24",
+            "adopted": false
+        },
+        {
+            "model": "UCS_photometric",
+            "parameter": "distance_J_MKO",
+            "value": 63.1,
+            "error": 9.3,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "pc",
+            "comments": null,
+            "reference": "UCS_24",
+            "adopted": false
+        },
+        {
+            "model": "UCS_photometric",
+            "parameter": "distance_K_MKO",
+            "value": 64.6,
+            "error": 8.6,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "pc",
+            "comments": null,
+            "reference": "UCS_24",
+            "adopted": false
+        },
+        {
+            "model": "UCS_photometric",
+            "parameter": "distance_Ks_2MASS",
+            "value": 64.3,
+            "error": 11.2,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "pc",
+            "comments": null,
+            "reference": "UCS_24",
+            "adopted": false
+        },
+        {
+            "model": "UCS_photometric",
+            "parameter": "distance_W2",
+            "value": 61.2,
+            "error": 4.5,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "pc",
+            "comments": null,
+            "reference": "UCS_24",
+            "adopted": false
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J08521399+4219215"
+        },
+        {
+            "other_name": "CWISE J085213.84+421920.2"
+        },
+        {
+            "other_name": "Gaia DR2 912945193400545664"
+        },
+        {
+            "other_name": "Gaia DR3 912945193400545664"
+        },
+        {
+            "other_name": "J0852+4219"
+        },
+        {
+            "other_name": "PSO J133.0577+42.3223"
+        },
+        {
+            "other_name": "SDSS J085213.94+421921.3"
+        },
+        {
+            "other_name": "SDSS J085213.95+421921.3"
+        },
+        {
+            "other_name": "SDSS J085213.96+421921.4"
+        },
+        {
+            "other_name": "TIC 21509052"
+        }
+    ],
+    "Parallaxes": [
+        {
+            "parallax_mas": 16.8118,
+            "parallax_error": 0.6221,
+            "parallax_error_upper": null,
+            "parallax_error_lower": null,
+            "adopted": false,
+            "comments": null,
+            "reference": "Gaia21a"
+        },
+        {
+            "parallax_mas": 16.8,
+            "parallax_error": 0.6,
+            "parallax_error_upper": null,
+            "parallax_error_lower": null,
+            "adopted": true,
+            "comments": null,
+            "reference": "Gaia23"
+        }
+    ],
+    "Photometry": [
+        {
+            "band": "2MASS/2MASS.H",
+            "magnitude": 15.001,
+            "magnitude_error": 0.089,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "2MASS",
+            "epoch": null,
+            "comments": "{\"Cflg_2MASS\": \"000\"}",
+            "reference": "Cutr03",
+            "regime": "nir"
+        },
+        {
+            "band": "2MASS/2MASS.J",
+            "magnitude": 15.644,
+            "magnitude_error": 0.075,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "2MASS",
+            "epoch": null,
+            "comments": "{\"Cflg_2MASS\": \"000\"}",
+            "reference": "Cutr03",
+            "regime": "nir"
+        },
+        {
+            "band": "2MASS/2MASS.Ks",
+            "magnitude": 14.438,
+            "magnitude_error": 0.087,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "2MASS",
+            "epoch": null,
+            "comments": "{\"Cflg_2MASS\": \"000\"}",
+            "reference": "Cutr03",
+            "regime": "nir"
+        },
+        {
+            "band": "GAIA/GAIA3.G",
+            "magnitude": 20.2698,
+            "magnitude_error": 0.0061,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "Gaia",
+            "epoch": null,
+            "comments": null,
+            "reference": "Gaia23",
+            "regime": "optical"
+        },
+        {
+            "band": "GAIA/GAIA3.Gbp",
+            "magnitude": 21.6746,
+            "magnitude_error": 0.1431,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "Gaia",
+            "epoch": null,
+            "comments": null,
+            "reference": "Gaia23",
+            "regime": "optical"
+        },
+        {
+            "band": "GAIA/GAIA3.Grp",
+            "magnitude": 18.6903,
+            "magnitude_error": 0.0253,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "Gaia",
+            "epoch": null,
+            "comments": null,
+            "reference": "Gaia23",
+            "regime": "optical"
+        },
+        {
+            "band": "PAN-STARRS/PS1.i",
+            "magnitude": 19.8113,
+            "magnitude_error": 0.0095,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "PS1",
+            "epoch": null,
+            "comments": "{\"i_nphot_P1\": \"34\", \"i_src_P1\": \"C\"}",
+            "reference": "Cham16",
+            "regime": "optical"
+        },
+        {
+            "band": "PAN-STARRS/PS1.y",
+            "magnitude": 17.3584,
+            "magnitude_error": 0.0129,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "PS1",
+            "epoch": null,
+            "comments": "{\"y_nphot_P1\": \"9\", \"y_src_P1\": \"C\"}",
+            "reference": "Cham16",
+            "regime": "optical"
+        },
+        {
+            "band": "PAN-STARRS/PS1.z",
+            "magnitude": 18.3161,
+            "magnitude_error": 0.009,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "PS1",
+            "epoch": null,
+            "comments": "{\"z_nphot_P1\": \"15\", \"z_src_P1\": \"C\"}",
+            "reference": "Cham16",
+            "regime": "optical"
+        },
+        {
+            "band": "UKIRT/WFCAM.J",
+            "magnitude": 15.522,
+            "magnitude_error": 0.008,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "UKIRT",
+            "epoch": null,
+            "comments": null,
+            "reference": "Schn23b",
+            "regime": "nir"
+        },
+        {
+            "band": "UKIRT/WFCAM.K",
+            "magnitude": 14.413,
+            "magnitude_error": 0.008,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "UKIRT",
+            "epoch": null,
+            "comments": null,
+            "reference": "Schn23b",
+            "regime": "nir"
+        },
+        {
+            "band": "WISE/WISE.W1",
+            "magnitude": 14.112,
+            "magnitude_error": 0.015,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "WISE",
+            "epoch": null,
+            "comments": "{\"chi2_W1\": \"0.511\", \"flag_WISE\": \"0000\"}",
+            "reference": "Maro21",
+            "regime": "nir"
+        },
+        {
+            "band": "WISE/WISE.W2",
+            "magnitude": 13.847,
+            "magnitude_error": 0.014,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "WISE",
+            "epoch": null,
+            "comments": "{\"chi2_W2\": \"0.853\", \"flag_WISE\": \"0000\"}",
+            "reference": "Maro21",
+            "regime": "nir"
+        },
+        {
+            "band": "WISE/WISE.W3",
+            "magnitude": 12.596,
+            "magnitude_error": 0.535,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "WISE",
+            "epoch": null,
+            "comments": "{\"chi2_W3\": \"0.966\", \"flag_WISE\": \"0000\", \"nb_AllWISE\": \"1\", \"neigh_AllWISE\": \"0\"}",
+            "reference": "Cutr13",
+            "regime": "mir"
+        },
+        {
+            "band": "WISE/WISE.W4",
+            "magnitude": 8.88,
+            "magnitude_error": null,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "WISE",
+            "epoch": null,
+            "comments": "{\"chi2_W4\": \"0.934\", \"flag_WISE\": \"0000\", \"nb_AllWISE\": \"1\", \"neigh_AllWISE\": \"0\", \"upper_limit\": tr",
+            "reference": "Cutr13",
+            "regime": "mir"
+        }
+    ],
+    "ProperMotions": [
+        {
+            "pm_ra": -97.005,
+            "pm_ra_error": 0.619,
+            "pm_ra_error_upper": null,
+            "pm_ra_error_lower": null,
+            "pm_dec": -84.167,
+            "pm_dec_error": 0.495,
+            "pm_dec_error_upper": null,
+            "pm_dec_error_lower": null,
+            "adopted": false,
+            "comments": null,
+            "reference": "Gaia21a"
+        },
+        {
+            "pm_ra": -97.0,
+            "pm_ra_error": 0.6,
+            "pm_ra_error_upper": null,
+            "pm_ra_error_lower": null,
+            "pm_dec": -84.2,
+            "pm_dec_error": 0.5,
+            "pm_dec_error_upper": null,
+            "pm_dec_error_lower": null,
+            "adopted": true,
+            "comments": null,
+            "reference": "Gaia23"
+        },
+        {
+            "pm_ra": -95.5,
+            "pm_ra_error": 2.6,
+            "pm_ra_error_upper": null,
+            "pm_ra_error_lower": null,
+            "pm_dec": -75.8,
+            "pm_dec_error": 2.7,
+            "pm_dec_error_upper": null,
+            "pm_dec_error_lower": null,
+            "adopted": false,
+            "comments": null,
+            "reference": "Magn20"
+        },
+        {
+            "pm_ra": -91.3,
+            "pm_ra_error": 7.4,
+            "pm_ra_error_upper": null,
+            "pm_ra_error_lower": null,
+            "pm_dec": -82.9,
+            "pm_dec_error": 8.0,
+            "pm_dec_error_upper": null,
+            "pm_dec_error_lower": null,
+            "adopted": false,
+            "comments": null,
+            "reference": "Maro21"
+        },
+        {
+            "pm_ra": -157.3,
+            "pm_ra_error": 44.2,
+            "pm_ra_error_upper": null,
+            "pm_ra_error_lower": null,
+            "pm_dec": -73.7,
+            "pm_dec_error": 30.8,
+            "pm_dec_error_upper": null,
+            "pm_dec_error_lower": null,
+            "adopted": false,
+            "comments": null,
+            "reference": "Schm10b"
+        }
+    ],
+    "RadialVelocities": [
+        {
+            "rv_kms": -99.0,
+            "rv_error": 51.0,
+            "rv_error_upper": null,
+            "rv_error_lower": null,
+            "adopted": false,
+            "comments": null,
+            "reference": "Abaz09"
+        }
+    ],
+    "SourceTypes": [
+        {
+            "source_type": "L0",
+            "comments": "regime=optical",
+            "adopted": false,
+            "reference": "Schm10b"
+        }
+    ]
+}

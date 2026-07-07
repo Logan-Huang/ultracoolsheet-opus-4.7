@@ -1,0 +1,250 @@
+{
+    "Sources": [
+        {
+            "source": "ULAS J221904.07+063059.1",
+            "ra_deg": 334.7669,
+            "dec_deg": 6.5166,
+            "epoch_year": 2000.0,
+            "equinox": "J2000",
+            "reference": "Maro15",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "ModeledParameters": [
+        {
+            "model": "BANYAN_Sigma",
+            "parameter": "banyan_sigma_max_prob_young",
+            "value": 0.014,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "",
+            "comments": null,
+            "reference": "UCS_24",
+            "adopted": false
+        },
+        {
+            "model": "UCS_BANYAN",
+            "parameter": "age",
+            "value": 2.5,
+            "error": null,
+            "error_upper": 4.3,
+            "error_lower": 2.0,
+            "unit": "Gyr",
+            "comments": "age_category=Field",
+            "reference": "UCS_24",
+            "adopted": true
+        },
+        {
+            "model": "UCS_photometric",
+            "parameter": "distance",
+            "value": 80.0,
+            "error": 12.0,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "pc",
+            "comments": "dist_W2_formula",
+            "reference": "UCS_24",
+            "adopted": true
+        },
+        {
+            "model": "UCS_photometric",
+            "parameter": "distance_J_MKO",
+            "value": 88.2,
+            "error": 14.4,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "pc",
+            "comments": null,
+            "reference": "UCS_24",
+            "adopted": false
+        },
+        {
+            "model": "UCS_photometric",
+            "parameter": "distance_K_MKO",
+            "value": 87.8,
+            "error": 12.3,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "pc",
+            "comments": null,
+            "reference": "UCS_24",
+            "adopted": false
+        },
+        {
+            "model": "UCS_photometric",
+            "parameter": "distance_W2",
+            "value": 80.4,
+            "error": 12.0,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "pc",
+            "comments": null,
+            "reference": "UCS_24",
+            "adopted": false
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "BRLT 308"
+        },
+        {
+            "other_name": "CWISE J221904.08+063059.2"
+        },
+        {
+            "other_name": "J2219+0630"
+        },
+        {
+            "other_name": "PSO J334.7670+06.5164"
+        },
+        {
+            "other_name": "ULAS J221904.07+063059.1"
+        }
+    ],
+    "Photometry": [
+        {
+            "band": "PAN-STARRS/PS1.y",
+            "magnitude": 20.429,
+            "magnitude_error": 0.1045,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "PS1",
+            "epoch": null,
+            "comments": "{\"y_nphot_P1\": \"12\", \"y_src_P1\": \"W\"}",
+            "reference": "Cham16",
+            "regime": "optical"
+        },
+        {
+            "band": "PAN-STARRS/PS1.z",
+            "magnitude": 21.7168,
+            "magnitude_error": 0.1619,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "PS1",
+            "epoch": null,
+            "comments": "{\"z_nphot_P1\": \"12\", \"z_src_P1\": \"W\"}",
+            "reference": "Cham16",
+            "regime": "optical"
+        },
+        {
+            "band": "UKIRT/WFCAM.H",
+            "magnitude": 17.208,
+            "magnitude_error": 0.049,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "UKIRT",
+            "epoch": null,
+            "comments": null,
+            "reference": "Lawr12",
+            "regime": "nir"
+        },
+        {
+            "band": "UKIRT/WFCAM.J",
+            "magnitude": 18.124,
+            "magnitude_error": 0.051,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "UKIRT",
+            "epoch": null,
+            "comments": null,
+            "reference": "WFAU19",
+            "regime": "nir"
+        },
+        {
+            "band": "UKIRT/WFCAM.K",
+            "magnitude": 16.447,
+            "magnitude_error": 0.045,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "UKIRT",
+            "epoch": null,
+            "comments": null,
+            "reference": "WFAU19",
+            "regime": "nir"
+        },
+        {
+            "band": "UKIRT/WFCAM.Y",
+            "magnitude": 19.523,
+            "magnitude_error": 0.088,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "UKIRT",
+            "epoch": null,
+            "comments": null,
+            "reference": "Lawr12",
+            "regime": "nir"
+        },
+        {
+            "band": "WISE/WISE.W1",
+            "magnitude": 15.783,
+            "magnitude_error": 0.024,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "WISE",
+            "epoch": null,
+            "comments": "{\"chi2_W1\": \"0.678\", \"flag_WISE\": \"0000\"}",
+            "reference": "Maro21",
+            "regime": "nir"
+        },
+        {
+            "band": "WISE/WISE.W2",
+            "magnitude": 15.529,
+            "magnitude_error": 0.045,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "WISE",
+            "epoch": null,
+            "comments": "{\"chi2_W2\": \"0.933\", \"flag_WISE\": \"0000\"}",
+            "reference": "Maro21",
+            "regime": "nir"
+        },
+        {
+            "band": "WISE/WISE.W3",
+            "magnitude": 12.463,
+            "magnitude_error": null,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "WISE",
+            "epoch": null,
+            "comments": "{\"chi2_W3\": \"0.824\", \"flag_WISE\": \"0000\", \"nb_AllWISE\": \"1\", \"neigh_AllWISE\": \"0\", \"upper_limit\": tr",
+            "reference": "Cutr13",
+            "regime": "mir"
+        },
+        {
+            "band": "WISE/WISE.W4",
+            "magnitude": 8.698,
+            "magnitude_error": null,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "WISE",
+            "epoch": null,
+            "comments": "{\"chi2_W4\": \"1.040\", \"flag_WISE\": \"0000\", \"nb_AllWISE\": \"1\", \"neigh_AllWISE\": \"0\", \"upper_limit\": tr",
+            "reference": "Cutr13",
+            "regime": "mir"
+        }
+    ],
+    "ProperMotions": [
+        {
+            "pm_ra": 37.0,
+            "pm_ra_error": 23.0,
+            "pm_ra_error_upper": null,
+            "pm_ra_error_lower": null,
+            "pm_dec": -43.0,
+            "pm_dec_error": 22.0,
+            "pm_dec_error_upper": null,
+            "pm_dec_error_lower": null,
+            "adopted": true,
+            "comments": null,
+            "reference": "Maro21"
+        }
+    ],
+    "SourceTypes": [
+        {
+            "source_type": "L5",
+            "comments": "regime=nir",
+            "adopted": false,
+            "reference": "Maro15"
+        }
+    ]
+}

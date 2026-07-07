@@ -1,0 +1,212 @@
+{
+    "Sources": [
+        {
+            "source": "ULAS J083258.66+011241.9",
+            "ra_deg": 128.2444,
+            "dec_deg": 1.2121,
+            "epoch_year": 2000.0,
+            "equinox": "J2000",
+            "reference": "Maro15",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "ModeledParameters": [
+        {
+            "model": "BANYAN_Sigma",
+            "parameter": "banyan_sigma_max_prob_young",
+            "value": 0.0,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "",
+            "comments": null,
+            "reference": "UCS_24",
+            "adopted": false
+        },
+        {
+            "model": "UCS_BANYAN",
+            "parameter": "age",
+            "value": 2.5,
+            "error": null,
+            "error_upper": 4.3,
+            "error_lower": 2.0,
+            "unit": "Gyr",
+            "comments": "age_category=Field",
+            "reference": "UCS_24",
+            "adopted": true
+        },
+        {
+            "model": "UCS_photometric",
+            "parameter": "distance",
+            "value": 150.0,
+            "error": 20.0,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "pc",
+            "comments": "dist_K_MKO_formula",
+            "reference": "UCS_24",
+            "adopted": true
+        },
+        {
+            "model": "UCS_photometric",
+            "parameter": "distance_J_MKO",
+            "value": 168.4,
+            "error": 25.0,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "pc",
+            "comments": null,
+            "reference": "UCS_24",
+            "adopted": false
+        },
+        {
+            "model": "UCS_photometric",
+            "parameter": "distance_K_MKO",
+            "value": 150.4,
+            "error": 20.3,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "pc",
+            "comments": null,
+            "reference": "UCS_24",
+            "adopted": false
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "BRLT 71"
+        },
+        {
+            "other_name": "J0832+0112"
+        },
+        {
+            "other_name": "PSO J128.2444+01.2115"
+        },
+        {
+            "other_name": "ULAS J083258.66+011241.9"
+        }
+    ],
+    "Photometry": [
+        {
+            "band": "PAN-STARRS/PS1.i",
+            "magnitude": 22.4041,
+            "magnitude_error": 0.0732,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "PS1",
+            "epoch": null,
+            "comments": "{\"i_nphot_P1\": \"15\", \"i_src_P1\": \"W\"}",
+            "reference": "Cham16",
+            "regime": "optical"
+        },
+        {
+            "band": "PAN-STARRS/PS1.y",
+            "magnitude": 20.1265,
+            "magnitude_error": 0.0801,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "PS1",
+            "epoch": null,
+            "comments": "{\"y_nphot_P1\": \"12\", \"y_src_P1\": \"W\"}",
+            "reference": "Cham16",
+            "regime": "optical"
+        },
+        {
+            "band": "PAN-STARRS/PS1.z",
+            "magnitude": 21.057,
+            "magnitude_error": 0.0589,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "PS1",
+            "epoch": null,
+            "comments": "{\"z_nphot_P1\": \"11\", \"z_src_P1\": \"W\"}",
+            "reference": "Cham16",
+            "regime": "optical"
+        },
+        {
+            "band": "UKIRT/WFCAM.H",
+            "magnitude": 17.138,
+            "magnitude_error": 0.053,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "UKIRT",
+            "epoch": null,
+            "comments": null,
+            "reference": "Lawr12",
+            "regime": "nir"
+        },
+        {
+            "band": "UKIRT/WFCAM.J",
+            "magnitude": 18.066,
+            "magnitude_error": 0.037,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "UKIRT",
+            "epoch": null,
+            "comments": null,
+            "reference": "WFAU19",
+            "regime": "nir"
+        },
+        {
+            "band": "UKIRT/WFCAM.K",
+            "magnitude": 16.549,
+            "magnitude_error": 0.044,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "UKIRT",
+            "epoch": null,
+            "comments": null,
+            "reference": "Lawr12",
+            "regime": "nir"
+        },
+        {
+            "band": "UKIRT/WFCAM.Y",
+            "magnitude": 19.256,
+            "magnitude_error": 0.07,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "UKIRT",
+            "epoch": null,
+            "comments": null,
+            "reference": "Lawr12",
+            "regime": "nir"
+        }
+    ],
+    "ProperMotions": [
+        {
+            "pm_ra": 0.0,
+            "pm_ra_error": 40.0,
+            "pm_ra_error_upper": null,
+            "pm_ra_error_lower": null,
+            "pm_dec": -160.0,
+            "pm_dec_error": 60.0,
+            "pm_dec_error_upper": null,
+            "pm_dec_error_lower": null,
+            "adopted": true,
+            "comments": null,
+            "reference": "Best18"
+        },
+        {
+            "pm_ra": 32.87,
+            "pm_ra_error": 70.73,
+            "pm_ra_error_upper": null,
+            "pm_ra_error_lower": null,
+            "pm_dec": -174.47,
+            "pm_dec_error": 65.93,
+            "pm_dec_error_upper": null,
+            "pm_dec_error_lower": null,
+            "adopted": false,
+            "comments": null,
+            "reference": "Magn20"
+        }
+    ],
+    "SourceTypes": [
+        {
+            "source_type": "L1.5",
+            "comments": "regime=nir",
+            "adopted": false,
+            "reference": "Maro15"
+        }
+    ]
+}

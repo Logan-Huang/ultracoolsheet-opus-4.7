@@ -1,0 +1,580 @@
+{
+    "Sources": [
+        {
+            "source": "2MASS J03264225-2102057",
+            "ra_deg": 51.6761,
+            "dec_deg": -21.035,
+            "epoch_year": 2000.0,
+            "equinox": "J2000",
+            "reference": "Gizi03",
+            "other_references": null,
+            "comments": "Gagn15c also find near-IR spectral type L4.1 FLD-G with SpeX"
+        }
+    ],
+    "Associations": [
+        {
+            "association": "ABDMG",
+            "membership_probability": null,
+            "comments": "uncertain",
+            "adopted": true,
+            "reference": "UCS_24"
+        }
+    ],
+    "ModeledParameters": [
+        {
+            "model": "BANYAN_Sigma",
+            "parameter": "banyan_sigma_max_prob_young",
+            "value": 0.99,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "",
+            "comments": null,
+            "reference": "UCS_24",
+            "adopted": false
+        },
+        {
+            "model": "BHAC15",
+            "parameter": "logg_evo",
+            "value": 4.76,
+            "error": 0.05,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "dex",
+            "comments": null,
+            "reference": "Gagn15c",
+            "adopted": false
+        },
+        {
+            "model": "BHAC15",
+            "parameter": "mass_evo",
+            "value": 30.03,
+            "error": 2.3,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "M_Jup",
+            "comments": null,
+            "reference": "Gagn15c",
+            "adopted": false
+        },
+        {
+            "model": "BHAC15",
+            "parameter": "radius_evo",
+            "value": 1.16,
+            "error": 0.02,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "R_Jup",
+            "comments": null,
+            "reference": "Gagn15c",
+            "adopted": false
+        },
+        {
+            "model": "BHAC15",
+            "parameter": "teff_evo",
+            "value": 1534.0,
+            "error": 22.0,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "K",
+            "comments": null,
+            "reference": "Gagn15c",
+            "adopted": false
+        },
+        {
+            "model": "BT-Settl",
+            "parameter": "log_Lbol",
+            "value": -4.17,
+            "error": 0.05,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "log10(Lsun)",
+            "comments": null,
+            "reference": "Gagn15c",
+            "adopted": false
+        },
+        {
+            "model": "BT-Settl",
+            "parameter": "logg_atmo",
+            "value": 4.0,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "dex",
+            "comments": null,
+            "reference": "Gagn15c",
+            "adopted": false
+        },
+        {
+            "model": "BT-Settl",
+            "parameter": "radius_atmo",
+            "value": 1.07,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "R_Jup",
+            "comments": null,
+            "reference": "Gagn15c",
+            "adopted": false
+        },
+        {
+            "model": "BT-Settl",
+            "parameter": "reduced_chi2_best_fit",
+            "value": 12.0,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "",
+            "comments": null,
+            "reference": "Gagn15c",
+            "adopted": false
+        },
+        {
+            "model": "BT-Settl",
+            "parameter": "teff_atmo",
+            "value": 1600.0,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "K",
+            "comments": null,
+            "reference": "Gagn15c",
+            "adopted": false
+        },
+        {
+            "model": "UCS_BANYAN",
+            "parameter": "age",
+            "value": 0.149,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "Gyr",
+            "comments": "age_category=ABDMG?",
+            "reference": "UCS_24",
+            "adopted": true
+        },
+        {
+            "model": "UCS_parallax",
+            "parameter": "distance_plx",
+            "value": 26.5,
+            "error": 1.3,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "pc",
+            "comments": null,
+            "reference": "UCS_24",
+            "adopted": false
+        },
+        {
+            "model": "UCS_photometric",
+            "parameter": "distance",
+            "value": 26.5,
+            "error": 1.3,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "pc",
+            "comments": "dist_plx_formula",
+            "reference": "UCS_24",
+            "adopted": true
+        },
+        {
+            "model": "UCS_photometric",
+            "parameter": "distance_J_2MASS",
+            "value": 29.8,
+            "error": 8.9,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "pc",
+            "comments": null,
+            "reference": "UCS_24",
+            "adopted": false
+        },
+        {
+            "model": "UCS_photometric",
+            "parameter": "distance_J_MKO",
+            "value": 27.7,
+            "error": 8.1,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "pc",
+            "comments": null,
+            "reference": "UCS_24",
+            "adopted": false
+        },
+        {
+            "model": "UCS_photometric",
+            "parameter": "distance_K_MKO",
+            "value": 25.3,
+            "error": 6.8,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "pc",
+            "comments": null,
+            "reference": "UCS_24",
+            "adopted": false
+        },
+        {
+            "model": "UCS_photometric",
+            "parameter": "distance_Ks_2MASS",
+            "value": 26.3,
+            "error": 7.3,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "pc",
+            "comments": null,
+            "reference": "UCS_24",
+            "adopted": false
+        },
+        {
+            "model": "UCS_photometric",
+            "parameter": "distance_W2",
+            "value": 21.7,
+            "error": 5.6,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "pc",
+            "comments": null,
+            "reference": "UCS_24",
+            "adopted": false
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "2MASS J03264225-2102057"
+        },
+        {
+            "other_name": "2MASSI J0326422-210205"
+        },
+        {
+            "other_name": "2MASSW J0326422-210205"
+        },
+        {
+            "other_name": "2MUCD 10184"
+        },
+        {
+            "other_name": "CWISE J032642.36-210208.0"
+        },
+        {
+            "other_name": "J0326-2102"
+        },
+        {
+            "other_name": "PSO J051.6764-21.0354"
+        },
+        {
+            "other_name": "TIC 92355422"
+        },
+        {
+            "other_name": "VHS J032642.36-210208.2"
+        },
+        {
+            "other_name": "WISE J032642.32-210207.2"
+        },
+        {
+            "other_name": "WISEA J032642.33-210207.3"
+        }
+    ],
+    "Parallaxes": [
+        {
+            "parallax_mas": 37.7,
+            "parallax_error": 1.8,
+            "parallax_error_upper": null,
+            "parallax_error_lower": null,
+            "adopted": true,
+            "comments": null,
+            "reference": "Sang23"
+        }
+    ],
+    "Photometry": [
+        {
+            "band": "2MASS/2MASS.H",
+            "magnitude": 14.793,
+            "magnitude_error": 0.066,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "2MASS",
+            "epoch": null,
+            "comments": "{\"Cflg_2MASS\": \"000\"}",
+            "reference": "Cutr03",
+            "regime": "nir"
+        },
+        {
+            "band": "2MASS/2MASS.J",
+            "magnitude": 16.134,
+            "magnitude_error": 0.094,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "2MASS",
+            "epoch": null,
+            "comments": "{\"Cflg_2MASS\": \"000\"}",
+            "reference": "Cutr03",
+            "regime": "nir"
+        },
+        {
+            "band": "2MASS/2MASS.Ks",
+            "magnitude": 13.922,
+            "magnitude_error": 0.066,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "2MASS",
+            "epoch": null,
+            "comments": "{\"Cflg_2MASS\": \"000\"}",
+            "reference": "Cutr03",
+            "regime": "nir"
+        },
+        {
+            "band": "PAN-STARRS/PS1.i",
+            "magnitude": 21.271,
+            "magnitude_error": 0.0378,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "PS1",
+            "epoch": null,
+            "comments": "{\"i_nphot_P1\": \"10\", \"i_src_P1\": \"C\"}",
+            "reference": "Cham16",
+            "regime": "optical"
+        },
+        {
+            "band": "PAN-STARRS/PS1.y",
+            "magnitude": 18.5456,
+            "magnitude_error": 0.0213,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "PS1",
+            "epoch": null,
+            "comments": "{\"y_nphot_P1\": \"12\", \"y_src_P1\": \"C\"}",
+            "reference": "Cham16",
+            "regime": "optical"
+        },
+        {
+            "band": "PAN-STARRS/PS1.z",
+            "magnitude": 19.6319,
+            "magnitude_error": 0.0192,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "PS1",
+            "epoch": null,
+            "comments": "{\"z_nphot_P1\": \"11\", \"z_src_P1\": \"C\"}",
+            "reference": "Cham16",
+            "regime": "optical"
+        },
+        {
+            "band": "Spitzer/IRAC.I1",
+            "magnitude": 12.6,
+            "magnitude_error": 0.01,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "Spitzer",
+            "epoch": null,
+            "comments": null,
+            "reference": "Kirk21",
+            "regime": "nir"
+        },
+        {
+            "band": "Spitzer/IRAC.I2",
+            "magnitude": 12.48,
+            "magnitude_error": 0.02,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "Spitzer",
+            "epoch": null,
+            "comments": null,
+            "reference": "Kirk21",
+            "regime": "nir"
+        },
+        {
+            "band": "UKIRT/WFCAM.H",
+            "magnitude": 14.851,
+            "magnitude_error": 0.051,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "UKIRT",
+            "epoch": null,
+            "comments": null,
+            "reference": "usyn24",
+            "regime": "nir"
+        },
+        {
+            "band": "UKIRT/WFCAM.J",
+            "magnitude": 15.965,
+            "magnitude_error": 0.006,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "UKIRT",
+            "epoch": null,
+            "comments": null,
+            "reference": "McMa21",
+            "regime": "nir"
+        },
+        {
+            "band": "UKIRT/WFCAM.K",
+            "magnitude": 13.854,
+            "magnitude_error": 0.051,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "UKIRT",
+            "epoch": null,
+            "comments": null,
+            "reference": "usyn24",
+            "regime": "nir"
+        },
+        {
+            "band": "UKIRT/WFCAM.Y",
+            "magnitude": 17.491,
+            "magnitude_error": 0.052,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "UKIRT",
+            "epoch": null,
+            "comments": null,
+            "reference": "usyn24",
+            "regime": "nir"
+        },
+        {
+            "band": "WISE/WISE.W1",
+            "magnitude": 12.964,
+            "magnitude_error": 0.012,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "WISE",
+            "epoch": null,
+            "comments": "{\"chi2_W1\": \"0.655\", \"flag_WISE\": \"0000\"}",
+            "reference": "Maro21",
+            "regime": "nir"
+        },
+        {
+            "band": "WISE/WISE.W2",
+            "magnitude": 12.476,
+            "magnitude_error": 0.01,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "WISE",
+            "epoch": null,
+            "comments": "{\"chi2_W2\": \"0.753\", \"flag_WISE\": \"0000\"}",
+            "reference": "Maro21",
+            "regime": "nir"
+        },
+        {
+            "band": "WISE/WISE.W3",
+            "magnitude": 12.241,
+            "magnitude_error": 0.251,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "WISE",
+            "epoch": null,
+            "comments": "{\"chi2_W3\": \"1.010\", \"flag_WISE\": \"0000\", \"nb_AllWISE\": \"1\", \"neigh_AllWISE\": \"0\"}",
+            "reference": "Cutr13",
+            "regime": "mir"
+        },
+        {
+            "band": "WISE/WISE.W4",
+            "magnitude": 9.29,
+            "magnitude_error": null,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "WISE",
+            "epoch": null,
+            "comments": "{\"chi2_W4\": \"0.968\", \"flag_WISE\": \"0000\", \"nb_AllWISE\": \"1\", \"neigh_AllWISE\": \"0\", \"upper_limit\": tr",
+            "reference": "Cutr13",
+            "regime": "mir"
+        }
+    ],
+    "ProperMotions": [
+        {
+            "pm_ra": 96.3,
+            "pm_ra_error": 2.3,
+            "pm_ra_error_upper": null,
+            "pm_ra_error_lower": null,
+            "pm_dec": -142.0,
+            "pm_dec_error": 1.8,
+            "pm_dec_error_upper": null,
+            "pm_dec_error_lower": null,
+            "adopted": true,
+            "comments": null,
+            "reference": "Best18"
+        },
+        {
+            "pm_ra": 103.0,
+            "pm_ra_error": 19.0,
+            "pm_ra_error_upper": null,
+            "pm_ra_error_lower": null,
+            "pm_dec": -130.0,
+            "pm_dec_error": 16.0,
+            "pm_dec_error_upper": null,
+            "pm_dec_error_lower": null,
+            "adopted": false,
+            "comments": null,
+            "reference": "Case08"
+        },
+        {
+            "pm_ra": 108.0,
+            "pm_ra_error": 14.0,
+            "pm_ra_error_upper": null,
+            "pm_ra_error_lower": null,
+            "pm_dec": -146.0,
+            "pm_dec_error": 15.0,
+            "pm_dec_error_upper": null,
+            "pm_dec_error_lower": null,
+            "adopted": false,
+            "comments": null,
+            "reference": "Fahe09"
+        },
+        {
+            "pm_ra": 87.89,
+            "pm_ra_error": 10.27,
+            "pm_ra_error_upper": null,
+            "pm_ra_error_lower": null,
+            "pm_dec": -141.72,
+            "pm_dec_error": 10.1,
+            "pm_dec_error_upper": null,
+            "pm_dec_error_lower": null,
+            "adopted": false,
+            "comments": null,
+            "reference": "Magn20"
+        },
+        {
+            "pm_ra": 83.1,
+            "pm_ra_error": 5.0,
+            "pm_ra_error_upper": null,
+            "pm_ra_error_lower": null,
+            "pm_dec": -143.7,
+            "pm_dec_error": 4.5,
+            "pm_dec_error_upper": null,
+            "pm_dec_error_lower": null,
+            "adopted": false,
+            "comments": null,
+            "reference": "Maro21"
+        }
+    ],
+    "SourceTypes": [
+        {
+            "source_type": "L4.1 FLD-G",
+            "comments": "regime=nir",
+            "adopted": false,
+            "reference": "Gagn15c"
+        },
+        {
+            "source_type": "L5 beta",
+            "comments": "regime=optical",
+            "adopted": false,
+            "reference": "Fahe16"
+        },
+        {
+            "source_type": "beta",
+            "comments": "gravity_opt",
+            "adopted": false,
+            "reference": "Fahe16"
+        },
+        {
+            "source_type": "lowg",
+            "comments": "literature_flag",
+            "adopted": false,
+            "reference": "Fahe16"
+        },
+        {
+            "source_type": "lowg",
+            "comments": "youth_evidence",
+            "adopted": false,
+            "reference": "UCS_24"
+        }
+    ]
+}

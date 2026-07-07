@@ -1,0 +1,38 @@
+<!doctype html><html><head><meta charset='utf-8'>
+<title>Column Information: UltracoolSheet - AgeValues.csv</title>
+<style>body{font-family:system-ui,sans-serif;max-width:1200px;margin:2em auto;padding:0 1em;}
+table{border-collapse:collapse;width:100%;}
+th,td{border:1px solid #ccc;padding:6px 10px;vertical-align:top;text-align:left;}
+th{background:#f4f4f4;} code{background:#f2f2f2;padding:1px 4px;border-radius:3px;}
+</style></head><body>
+<h1>Column Information: UltracoolSheet - AgeValues.csv</h1>
+<ul>
+<li><b>File:</b> <code>UltracoolSheet - AgeValues.csv</code></li>
+<li><b>Format:</b> csv</li>
+<li><b>Reader:</b> pandas</li>
+<li><b>Rows:</b> 286</li>
+<li><b>Columns:</b> 9</li>
+</ul>
+<table><thead><tr><th>Column</th><th>Description</th><th>Units</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>age_category_name</code></td><td>List of age categories, which can be based on stellar membership (in moving group or star-forming region), spectroscopic gravity, companionship with another object with an age estimate, or a general assignment to the Field. Note that objects categorized as &quot;Field&quot; are assigned the Dupuy &amp; Liu 2017 age distribution for ultracool dwarfs, which is derived from high-precision dynamical masses for a sample of binaries within 40 pc.   Field objects at larger distances may better be described by a slightly different (older) age distribution.)    When individual objects that are companions are listed here, the name of the ultracool companion itself is given, not the age of the primary star.   This field corresponds to the lookup table used by age_category in the Main tab. [These names must never contain &quot;?&quot; or &quot;!&quot; given the way in which these characters are used by age_gyr_formula in the Main tab.]</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>age_type</code></td><td>Method used to establish the age of the age_category_name.  
+   &quot;region&quot; = from the stellar association
+   &quot;gravity&quot; = spectroscopic gravity
+   &quot;hoststar&quot; =  from the host star
+   &quot;dynmass&quot; = from a dynamical mass combined with substellar cooling models
+   &quot;none&quot; = a literature search was performed for age information but nothing was found.</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>age_gyr</code></td><td>Median/average of the age range</td><td>Gyr</td><td><code>float64</code></td></tr>
+<tr><td><code>age_upp_err</code></td><td>Upper error bar (or upper range for 68% confidence limit)</td><td>Gyr</td><td><code>float64</code></td></tr>
+<tr><td><code>age_low_err</code></td><td>Lower error bar (or lower range for 68% confidence limit)</td><td>Gyr</td><td><code>float64</code></td></tr>
+<tr><td><code>age_range_type</code></td><td>Age distribution type, either &quot;normal&quot; or &quot;uniform&quot; or &quot;single_value&quot;.  (If not specified in the literature analysis, typically uniform is assigned here.)</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>ref_age</code></td><td>Reference(s) for the age information</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>age_notes</code></td><td>Notes about the age information</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>age_not_used</code></td><td>A note to indicate if the tabulated age information for an object is not used by age_category in the Main tab, because it is superseded by membership in a stellar association.</td><td>&mdash;</td><td><code>str</code></td></tr>
+</tbody></table>
+<h2>Notes</h2><ul>
+<li>Source: raw-data/UltracoolSheet - AgeValues.csv</li>
+<li>Descriptions and units enriched from raw-data/UltracoolSheet - README.csv (tab: AgeValues).</li>
+<li>UltracoolSheet sentinel handling: `null` and `NaN` treated as missing (pandas NA).</li>
+<li>String columns display as `str` (pandas object dtype).</li>
+</ul>
+</body></html>

@@ -1,7 +1,7 @@
 ---
-name: astrodb_template
-"@id": "#astrodb_template"
-description: "Template database for use by the AstroDB Toolkit"
+name: ultracoolsheet
+"@id": "#ultracoolsheet"
+description: "AstroDB compilation of ultracool dwarfs (late-M, L, T, Y dwarfs) and imaged exoplanets, aggregated from the UltracoolSheet (Best et al., Zenodo DOI 10.5281/zenodo.4169084)."
 
 ######################################################
 # CONVENTIONS
@@ -412,6 +412,87 @@ tables:
       length: 100
       description: Free-form comments for this entry
       ivoa:ucd: meta.note
+
+
+  - name: AgeCategoryList
+    "@id": "#AgeCategoryList"
+    description: "Age category lookup table. Each row is a named age assignment used by UltracoolSheet's age_category column: field-age, moving-group, star-forming region, or per-system individual age. Values here are referenced from ModeledParameters (via parameter='age') and from Associations."
+    primaryKey:
+    - "#AgeCategoryList.age_category_name"
+
+    columns:
+    - name: age_category_name
+      "@id": "#AgeCategoryList.age_category_name"
+      datatype: string
+      length: 50
+      description: Age category identifier (Field, BPMG, TWA, USCO, individual system name, etc.)
+      ivoa:ucd: meta.id;meta.main
+      nullable: false
+    - name: age_type
+      "@id": "#AgeCategoryList.age_type"
+      datatype: string
+      length: 30
+      description: Category kind (general / YMG / SFR / system_age).
+      ivoa:ucd: meta.code
+    - name: age_gyr
+      "@id": "#AgeCategoryList.age_gyr"
+      datatype: double
+      description: Representative age in Gyr.
+      fits:tunit: Gyr
+      ivoa:ucd: time.age
+    - name: age_upp_err
+      "@id": "#AgeCategoryList.age_upp_err"
+      datatype: double
+      description: Upper 1-sigma uncertainty on age_gyr.
+      fits:tunit: Gyr
+      ivoa:ucd: stat.error;time.age
+    - name: age_low_err
+      "@id": "#AgeCategoryList.age_low_err"
+      datatype: double
+      description: Lower 1-sigma uncertainty on age_gyr.
+      fits:tunit: Gyr
+      ivoa:ucd: stat.error;time.age
+    - name: age_range_type
+      "@id": "#AgeCategoryList.age_range_type"
+      datatype: string
+      length: 20
+      description: Distribution type of the age range ('normal' or 'uniform').
+      ivoa:ucd: meta.code
+    - name: reference
+      "@id": "#AgeCategoryList.reference"
+      datatype: string
+      length: 30
+      description: Publication reference for the age assignment; links to Publications table.
+      ivoa:ucd: meta.ref
+    - name: notes
+      "@id": "#AgeCategoryList.notes"
+      datatype: string
+      length: 1000
+      description: Free-form notes on the age assignment.
+      ivoa:ucd: meta.note
+    - name: not_used
+      "@id": "#AgeCategoryList.not_used"
+      datatype: string
+      length: 30
+      description: Flag marking entries retained for provenance but not adopted.
+      ivoa:ucd: meta.code
+
+    indexes:
+      - name: PK_AgeCategoryList
+        "@id": "#PK_AgeCategoryList"
+        description: Primary key for AgeCategoryList table
+        columns:
+        - "#AgeCategoryList.age_category_name"
+
+    constraints:
+      - name: AgeCategoryList_reference_Publications_reference
+        "@type": "ForeignKey"
+        "@id": "#FK_AgeCategoryList_reference_Publications_reference"
+        description: Link AgeCategoryList reference to Publications table
+        columns:
+        - "#AgeCategoryList.reference"
+        referencedColumns:
+        - "#Publications.reference"
 
 
 ######################################################
@@ -1495,6 +1576,11 @@ tables:
       description: Reference; links to Publications table
       ivoa:ucd: meta.ref
       nullable: false
+    - name: adopted
+      "@id": "#ModeledParameters.adopted"
+      datatype: boolean
+      description: Flag marking, among multiple ModeledParameters rows for the same (source, parameter), the preferred/adopted value.
+      ivoa:ucd: meta.code
 
     indexes:
       - name: PK_ModeledParameters

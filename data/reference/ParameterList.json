@@ -1,18 +1,326 @@
 [
     {
+        "parameter": "distance",
+        "description": "Distance (adopted from best available column)."
+    },
+    {
+        "parameter": "distance_plx",
+        "description": "Distance derived from parallax."
+    },
+    {
+        "parameter": "distance_J_2MASS",
+        "description": "Photometric distance from 2MASS J."
+    },
+    {
+        "parameter": "distance_J_MKO",
+        "description": "Photometric distance from MKO J."
+    },
+    {
+        "parameter": "distance_Ks_2MASS",
+        "description": "Photometric distance from 2MASS Ks."
+    },
+    {
+        "parameter": "distance_K_MKO",
+        "description": "Photometric distance from MKO K."
+    },
+    {
+        "parameter": "distance_W2",
+        "description": "Photometric distance from WISE W2."
+    },
+    {
         "parameter": "age",
-        "description": "Age of the source"
+        "description": "Age in Gyr."
     },
     {
-        "parameter": "mass",
-        "description": "Mass of the source"
+        "parameter": "banyan_sigma",
+        "description": "BANYAN Sigma moving-group probability output."
     },
     {
-        "parameter": "metallicity",
-        "description": "Metallicity of the source"
+        "parameter": "banyan_sigma_max_hypo_young",
+        "description": "BANYAN Sigma most-probable young hypothesis."
     },
     {
-        "parameter": "distance modulus",
-        "description": "Distance modulus of the source"
+        "parameter": "banyan_sigma_max_prob_young",
+        "description": "BANYAN Sigma probability associated with the most-probable young hypothesis."
+    },
+    {
+        "parameter": "banyan_sigma_input_params",
+        "description": "String describing which inputs BANYAN Sigma used."
+    },
+    {
+        "parameter": "RUWE_Gaia",
+        "description": "Gaia Renormalized Unit Weight Error."
+    },
+    {
+        "parameter": "nep_Gaia",
+        "description": "Number of epochs used by Gaia astrometry."
+    },
+    {
+        "parameter": "sptnum_photdist",
+        "description": "Numeric spectral type used to compute photometric distances."
+    },
+    {
+        "parameter": "teff_atmo",
+        "description": "Atmospheric-model effective temperature."
+    },
+    {
+        "parameter": "radius_atmo",
+        "description": "Atmospheric-model radius."
+    },
+    {
+        "parameter": "logg_atmo",
+        "description": "Atmospheric-model log surface gravity."
+    },
+    {
+        "parameter": "log_Lbol",
+        "description": "Log10 of bolometric luminosity relative to Lsun."
+    },
+    {
+        "parameter": "teff_evo",
+        "description": "Evolutionary-model effective temperature."
+    },
+    {
+        "parameter": "radius_evo",
+        "description": "Evolutionary-model radius."
+    },
+    {
+        "parameter": "mass_evo",
+        "description": "Evolutionary-model mass."
+    },
+    {
+        "parameter": "logg_evo",
+        "description": "Evolutionary-model log surface gravity."
+    },
+    {
+        "parameter": "spex_slit_size",
+        "description": "SpeX prism slit size."
+    },
+    {
+        "parameter": "spex_prism_snr",
+        "description": "SpeX prism SNR."
+    },
+    {
+        "parameter": "reduced_chi2_best_fit",
+        "description": "Reduced chi-squared of best-fit atmospheric model."
+    },
+    {
+        "parameter": "separation_au",
+        "description": "Companion projected separation in AU (from Binaries.csv)."
+    },
+    {
+        "parameter": "delta_magnitude",
+        "description": "Delta magnitude between binary components in a given band."
+    },
+    {
+        "parameter": "spt_component",
+        "description": "Spectral type of a resolved binary/triple component."
+    },
+    {
+        "parameter": "H_2MASS_pri",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "H_2MASS_sec",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "H_MKO_pri",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "H_MKO_sec",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "J_2MASS_pri",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "J_2MASS_sec",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "J_MKO_pri",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "J_MKO_sec",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "K_MKO_pri",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "K_MKO_sec",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "Ks_2MASS_pri",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "Ks_2MASS_sec",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "Y_MKO_pri",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "Y_MKO_sec",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "delta_F110W",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "delta_F110W_p21",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "delta_F170M",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "delta_F170M_p21",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "delta_F814W",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "delta_F814W_p21",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "delta_F814W_p31",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "delta_F814W_p32",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "delta_F850LP",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "delta_F850LP_p21",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "delta_H_2MASS",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "delta_H_2MASS_p21",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "delta_H_2MASS_p32",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "delta_H_MKO",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "delta_H_MKO_p21",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "delta_H_MKO_p31",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "delta_H_MKO_p32",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "delta_J_2MASS",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "delta_J_2MASS_p21",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "delta_J_2MASS_p32",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "delta_J_MKO",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "delta_J_MKO_p21",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "delta_J_MKO_p31",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "delta_J_MKO_p32",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "delta_K_MKO",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "delta_K_MKO_p21",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "delta_K_MKO_p32",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "delta_Ks_2MASS",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "delta_Ks_2MASS_p21",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "delta_Ks_2MASS_p31",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "delta_Ks_2MASS_p32",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "delta_Lp_MKO",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "delta_Lp_MKO_p21",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "delta_Lp_MKO_p31",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "delta_Lp_MKO_p32",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "delta_Y_MKO",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "sptnum_pri",
+        "description": "auto-added at ingest from Binaries/Triples+"
+    },
+    {
+        "parameter": "sptnum_sec",
+        "description": "auto-added at ingest from Binaries/Triples+"
     }
 ]

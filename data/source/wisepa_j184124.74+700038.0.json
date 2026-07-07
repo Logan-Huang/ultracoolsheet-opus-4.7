@@ -1,0 +1,476 @@
+{
+    "Sources": [
+        {
+            "source": "WISEPA J184124.74+700038.0",
+            "ra_deg": 280.3537,
+            "dec_deg": 70.0087,
+            "epoch_year": 2000.0,
+            "equinox": "J2000",
+            "reference": "Kirk11",
+            "other_references": null,
+            "comments": "Photometry from 2MASS reject Table. Binary: a=0\".07+/-0\".014 @ 82deg+/-9deg on 2010 Jul 1 (Geli11)."
+        }
+    ],
+    "CompanionParameters": [
+        {
+            "companion": "WISEPA J184124.74+700038.0 AB",
+            "parameter": "H_MKO_pri",
+            "value": 17.73,
+            "error": 0.07,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "mag",
+            "comments": null,
+            "reference": "Geli11"
+        },
+        {
+            "companion": "WISEPA J184124.74+700038.0 AB",
+            "parameter": "H_MKO_sec",
+            "value": 17.75,
+            "error": 0.07,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "mag",
+            "comments": null,
+            "reference": "Geli11"
+        },
+        {
+            "companion": "WISEPA J184124.74+700038.0 AB",
+            "parameter": "J_MKO_pri",
+            "value": 17.24,
+            "error": 0.08,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "mag",
+            "comments": null,
+            "reference": "Geli11"
+        },
+        {
+            "companion": "WISEPA J184124.74+700038.0 AB",
+            "parameter": "J_MKO_sec",
+            "value": 17.57,
+            "error": 0.1,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "mag",
+            "comments": null,
+            "reference": "Geli11"
+        },
+        {
+            "companion": "WISEPA J184124.74+700038.0 AB",
+            "parameter": "delta_H_MKO",
+            "value": 0.02,
+            "error": 0.12,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "mag",
+            "comments": null,
+            "reference": "Geli11"
+        },
+        {
+            "companion": "WISEPA J184124.74+700038.0 AB",
+            "parameter": "delta_J_MKO",
+            "value": 0.33,
+            "error": 0.17,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "mag",
+            "comments": null,
+            "reference": "Geli11"
+        },
+        {
+            "companion": "WISEPA J184124.74+700038.0 AB",
+            "parameter": "delta_Ks_2MASS",
+            "value": 0.1,
+            "error": 0.09,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "mag",
+            "comments": null,
+            "reference": "Geli11"
+        },
+        {
+            "companion": "WISEPA J184124.74+700038.0 AB",
+            "parameter": "separation_au",
+            "value": 2.0,
+            "error": 0.5,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "AU",
+            "comments": null,
+            "reference": "UCS_24"
+        },
+        {
+            "companion": "WISEPA J184124.74+700038.0 AB",
+            "parameter": "sptnum_pri",
+            "value": 25.0,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "sptnum",
+            "comments": null,
+            "reference": "Geli11"
+        },
+        {
+            "companion": "WISEPA J184124.74+700038.0 AB",
+            "parameter": "sptnum_sec",
+            "value": 25.0,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "sptnum",
+            "comments": null,
+            "reference": "Geli11"
+        }
+    ],
+    "CompanionRelationships": [
+        {
+            "companion": "WISEPA J184124.74+700038.0 AB",
+            "relationship": "visual",
+            "projected_separation_arcsec": 70.0,
+            "projected_separation_error": 14.0,
+            "projected_separation_error_upper": null,
+            "projected_separation_error_lower": null,
+            "comments": "epoch_bin=2010-07-01",
+            "reference": "Geli11",
+            "other_companion_names": null
+        }
+    ],
+    "ModeledParameters": [
+        {
+            "model": "BANYAN_Sigma",
+            "parameter": "banyan_sigma_max_prob_young",
+            "value": 0.0,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "",
+            "comments": null,
+            "reference": "UCS_24",
+            "adopted": false
+        },
+        {
+            "model": "UCS_BANYAN",
+            "parameter": "age",
+            "value": 2.5,
+            "error": null,
+            "error_upper": 4.3,
+            "error_lower": 2.0,
+            "unit": "Gyr",
+            "comments": "age_category=Field",
+            "reference": "UCS_24",
+            "adopted": true
+        },
+        {
+            "model": "UCS_parallax",
+            "parameter": "distance_plx",
+            "value": 29.0,
+            "error": 3.0,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "pc",
+            "comments": null,
+            "reference": "UCS_24",
+            "adopted": false
+        },
+        {
+            "model": "UCS_photometric",
+            "parameter": "distance",
+            "value": 29.0,
+            "error": 3.0,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "pc",
+            "comments": "dist_plx_formula",
+            "reference": "UCS_24",
+            "adopted": true
+        },
+        {
+            "model": "UCS_photometric",
+            "parameter": "distance_J_MKO",
+            "value": 36.8,
+            "error": 7.4,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "pc",
+            "comments": null,
+            "reference": "UCS_24",
+            "adopted": false
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "** GNO    2"
+        },
+        {
+            "other_name": "2MASSA J18412498+7000324"
+        },
+        {
+            "other_name": "CWISE J184124.66+700040.7"
+        },
+        {
+            "other_name": "EQ J1841+7000"
+        },
+        {
+            "other_name": "J1841+7000"
+        },
+        {
+            "other_name": "PSO J280.3529+70.0111"
+        },
+        {
+            "other_name": "WDS J18414+7001AB"
+        },
+        {
+            "other_name": "WISE J184124.73+700038.0"
+        },
+        {
+            "other_name": "WISEA J184124.74+700038.2"
+        },
+        {
+            "other_name": "WISEP J184124.73+700038.0"
+        },
+        {
+            "other_name": "WISEP J184124.74+700038.0"
+        },
+        {
+            "other_name": "WISEPA J184124.74+700038.0"
+        }
+    ],
+    "Parallaxes": [
+        {
+            "parallax_mas": 35.0,
+            "parallax_error": 4.0,
+            "parallax_error_upper": null,
+            "parallax_error_lower": null,
+            "adopted": true,
+            "comments": null,
+            "reference": "Kirk21"
+        }
+    ],
+    "Photometry": [
+        {
+            "band": "2MASS/2MASS.H",
+            "magnitude": 16.912,
+            "magnitude_error": 0.082,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "2MASS",
+            "epoch": null,
+            "comments": null,
+            "reference": "Kirk11",
+            "regime": "nir"
+        },
+        {
+            "band": "2MASS/2MASS.J",
+            "magnitude": 16.8,
+            "magnitude_error": 0.035,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "2MASS",
+            "epoch": null,
+            "comments": null,
+            "reference": "Kirk11",
+            "regime": "nir"
+        },
+        {
+            "band": "2MASS/2MASS.Ks",
+            "magnitude": 15.626,
+            "magnitude_error": null,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "2MASS",
+            "epoch": null,
+            "comments": "{\"upper_limit\": true}",
+            "reference": "Skru06",
+            "regime": "nir"
+        },
+        {
+            "band": "PAN-STARRS/PS1.y",
+            "magnitude": 19.2931,
+            "magnitude_error": 0.0312,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "PS1",
+            "epoch": null,
+            "comments": "{\"y_nphot_P1\": \"3\", \"y_src_P1\": \"C\"}",
+            "reference": "Cham16",
+            "regime": "optical"
+        },
+        {
+            "band": "PAN-STARRS/PS1.z",
+            "magnitude": 20.8145,
+            "magnitude_error": 0.1502,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "PS1",
+            "epoch": null,
+            "comments": "{\"z_nphot_P1\": \"3\", \"z_src_P1\": \"C\"}",
+            "reference": "Cham16",
+            "regime": "optical"
+        },
+        {
+            "band": "Spitzer/IRAC.I1",
+            "magnitude": 15.63,
+            "magnitude_error": 0.03,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "Spitzer",
+            "epoch": null,
+            "comments": null,
+            "reference": "Kirk11",
+            "regime": "nir"
+        },
+        {
+            "band": "Spitzer/IRAC.I2",
+            "magnitude": 14.33,
+            "magnitude_error": 0.02,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "Spitzer",
+            "epoch": null,
+            "comments": null,
+            "reference": "Kirk11",
+            "regime": "nir"
+        },
+        {
+            "band": "UKIRT/WFCAM.H",
+            "magnitude": 16.99,
+            "magnitude_error": 0.04,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "UKIRT",
+            "epoch": null,
+            "comments": null,
+            "reference": "Kirk11",
+            "regime": "nir"
+        },
+        {
+            "band": "UKIRT/WFCAM.J",
+            "magnitude": 16.64,
+            "magnitude_error": 0.03,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "UKIRT",
+            "epoch": null,
+            "comments": null,
+            "reference": "Kirk11",
+            "regime": "nir"
+        },
+        {
+            "band": "WISE/WISE.W1",
+            "magnitude": 16.442,
+            "magnitude_error": 0.021,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "WISE",
+            "epoch": null,
+            "comments": "{\"chi2_W1\": \"1.660\", \"flag_WISE\": \"0000\"}",
+            "reference": "Maro21",
+            "regime": "nir"
+        },
+        {
+            "band": "WISE/WISE.W2",
+            "magnitude": 14.36,
+            "magnitude_error": 0.013,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "WISE",
+            "epoch": null,
+            "comments": "{\"chi2_W2\": \"1.170\", \"flag_WISE\": \"0000\"}",
+            "reference": "Maro21",
+            "regime": "nir"
+        },
+        {
+            "band": "WISE/WISE.W3",
+            "magnitude": 13.247,
+            "magnitude_error": 0.428,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "WISE",
+            "epoch": null,
+            "comments": "{\"chi2_W3\": \"0.952\", \"flag_WISE\": \"0000\", \"nb_AllWISE\": \"1\", \"neigh_AllWISE\": \"0\"}",
+            "reference": "Cutr13",
+            "regime": "mir"
+        },
+        {
+            "band": "WISE/WISE.W4",
+            "magnitude": 9.379,
+            "magnitude_error": null,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "WISE",
+            "epoch": null,
+            "comments": "{\"chi2_W4\": \"0.929\", \"flag_WISE\": \"0000\", \"nb_AllWISE\": \"1\", \"neigh_AllWISE\": \"0\", \"upper_limit\": tr",
+            "reference": "Cutr13",
+            "regime": "mir"
+        }
+    ],
+    "ProperMotions": [
+        {
+            "pm_ra": -79.0,
+            "pm_ra_error": 21.9,
+            "pm_ra_error_upper": null,
+            "pm_ra_error_lower": null,
+            "pm_dec": 537.4,
+            "pm_dec_error": 43.1,
+            "pm_dec_error_upper": null,
+            "pm_dec_error_lower": null,
+            "adopted": false,
+            "comments": null,
+            "reference": "Best18"
+        },
+        {
+            "pm_ra": -66.6,
+            "pm_ra_error": 0.8,
+            "pm_ra_error_upper": null,
+            "pm_ra_error_lower": null,
+            "pm_dec": 537.1,
+            "pm_dec_error": 0.8,
+            "pm_dec_error_upper": null,
+            "pm_dec_error_lower": null,
+            "adopted": true,
+            "comments": null,
+            "reference": "Kirk21"
+        },
+        {
+            "pm_ra": -65.46,
+            "pm_ra_error": 89.31,
+            "pm_ra_error_upper": null,
+            "pm_ra_error_lower": null,
+            "pm_dec": 619.2,
+            "pm_dec_error": 89.31,
+            "pm_dec_error_upper": null,
+            "pm_dec_error_lower": null,
+            "adopted": false,
+            "comments": null,
+            "reference": "Magn20"
+        },
+        {
+            "pm_ra": -54.9,
+            "pm_ra_error": 11.3,
+            "pm_ra_error_upper": null,
+            "pm_ra_error_lower": null,
+            "pm_dec": 493.9,
+            "pm_dec_error": 11.7,
+            "pm_dec_error_upper": null,
+            "pm_dec_error_lower": null,
+            "adopted": false,
+            "comments": null,
+            "reference": "Maro21"
+        }
+    ],
+    "SourceTypes": [
+        {
+            "source_type": "T5",
+            "comments": "regime=optical",
+            "adopted": false,
+            "reference": "Kirk11"
+        },
+        {
+            "source_type": "multiple_unresolved",
+            "comments": "Y: Geli11",
+            "adopted": false,
+            "reference": "UCS_24"
+        }
+    ]
+}

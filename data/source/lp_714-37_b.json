@@ -1,0 +1,260 @@
+{
+    "Sources": [
+        {
+            "source": "LP 714-37 B",
+            "ra_deg": 62.7006,
+            "dec_deg": -12.862,
+            "epoch_year": 2000.0,
+            "equinox": "J2000",
+            "reference": "Phan05a",
+            "other_references": null,
+            "comments": null
+        }
+    ],
+    "CompanionParameters": [
+        {
+            "companion": "LP 714-37 B AB",
+            "parameter": "delta_K_MKO",
+            "value": 0.3,
+            "error": 0.07,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "mag",
+            "comments": null,
+            "reference": "Phan06c"
+        },
+        {
+            "companion": "LP 714-37 B AB",
+            "parameter": "separation_au",
+            "value": 8.46,
+            "error": 0.28,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "AU",
+            "comments": null,
+            "reference": "UCS_24"
+        }
+    ],
+    "CompanionRelationships": [
+        {
+            "companion": "LP 714-37 B AB",
+            "relationship": "visual",
+            "projected_separation_arcsec": 360.0,
+            "projected_separation_error": 10.0,
+            "projected_separation_error_upper": null,
+            "projected_separation_error_lower": null,
+            "comments": "epoch_bin=2005-10-13",
+            "reference": "Phan06c",
+            "other_companion_names": null
+        }
+    ],
+    "ModeledParameters": [
+        {
+            "model": "BANYAN_Sigma",
+            "parameter": "banyan_sigma_max_prob_young",
+            "value": 0.0,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "",
+            "comments": null,
+            "reference": "UCS_24",
+            "adopted": false
+        },
+        {
+            "model": "Gaia",
+            "parameter": "RUWE_Gaia",
+            "value": 16.402,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "",
+            "comments": null,
+            "reference": "Gaia23",
+            "adopted": false
+        },
+        {
+            "model": "Gaia",
+            "parameter": "nep_Gaia",
+            "value": 18.0,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "",
+            "comments": null,
+            "reference": "Gaia23",
+            "adopted": false
+        },
+        {
+            "model": "UCS_BANYAN",
+            "parameter": "age",
+            "value": 2.5,
+            "error": null,
+            "error_upper": 4.3,
+            "error_lower": 2.0,
+            "unit": "Gyr",
+            "comments": "age_category=Field",
+            "reference": "UCS_24",
+            "adopted": true
+        },
+        {
+            "model": "UCS_parallax",
+            "parameter": "distance_plx",
+            "value": 23.5,
+            "error": 0.4,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "pc",
+            "comments": null,
+            "reference": "UCS_24",
+            "adopted": false
+        },
+        {
+            "model": "UCS_photometric",
+            "parameter": "distance",
+            "value": 23.5,
+            "error": 0.4,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "pc",
+            "comments": "dist_plx_formula",
+            "reference": "UCS_24",
+            "adopted": true
+        }
+    ],
+    "Names": [
+        {
+            "other_name": "** PHB    1B"
+        },
+        {
+            "other_name": "Gaia DR2 3188811632989991296"
+        },
+        {
+            "other_name": "Gaia DR2 3188811632989991424"
+        },
+        {
+            "other_name": "Gaia DR3 3188811632992226176"
+        },
+        {
+            "other_name": "Gaia DR3 3188811632992226304"
+        },
+        {
+            "other_name": "LP  714-37 B"
+        },
+        {
+            "other_name": "LP 714-37 B"
+        },
+        {
+            "other_name": "PSO J062.7001-12.8633"
+        },
+        {
+            "other_name": "WDS J04108-1252B"
+        }
+    ],
+    "Parallaxes": [
+        {
+            "parallax_mas": 44.84,
+            "parallax_error": 0.04,
+            "parallax_error_upper": null,
+            "parallax_error_lower": null,
+            "adopted": false,
+            "comments": null,
+            "reference": "Gaia21a"
+        },
+        {
+            "parallax_mas": 42.6,
+            "parallax_error": 0.8,
+            "parallax_error_upper": null,
+            "parallax_error_lower": null,
+            "adopted": true,
+            "comments": null,
+            "reference": "Gaia23"
+        }
+    ],
+    "Photometry": [
+        {
+            "band": "GAIA/GAIA3.G",
+            "magnitude": 16.1744,
+            "magnitude_error": 0.0054,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "Gaia",
+            "epoch": null,
+            "comments": null,
+            "reference": "Gaia23",
+            "regime": "optical"
+        }
+    ],
+    "ProperMotions": [
+        {
+            "pm_ra": -146.34,
+            "pm_ra_error": 0.03,
+            "pm_ra_error_upper": null,
+            "pm_ra_error_lower": null,
+            "pm_dec": -395.81,
+            "pm_dec_error": 0.03,
+            "pm_dec_error_upper": null,
+            "pm_dec_error_lower": null,
+            "adopted": false,
+            "comments": null,
+            "reference": "Gaia21a"
+        },
+        {
+            "pm_ra": -150.3,
+            "pm_ra_error": 0.7,
+            "pm_ra_error_upper": null,
+            "pm_ra_error_lower": null,
+            "pm_dec": -391.1,
+            "pm_dec_error": 0.7,
+            "pm_dec_error_upper": null,
+            "pm_dec_error_lower": null,
+            "adopted": true,
+            "comments": null,
+            "reference": "Gaia23"
+        },
+        {
+            "pm_ra": -161.6,
+            "pm_ra_error": 71.4,
+            "pm_ra_error_upper": null,
+            "pm_ra_error_lower": null,
+            "pm_dec": -371.2,
+            "pm_dec_error": 46.1,
+            "pm_dec_error_upper": null,
+            "pm_dec_error_lower": null,
+            "adopted": false,
+            "comments": null,
+            "reference": "Magn20"
+        }
+    ],
+    "RadialVelocities": [
+        {
+            "rv_kms": -21.0,
+            "rv_error": 4.0,
+            "rv_error_upper": null,
+            "rv_error_lower": null,
+            "adopted": true,
+            "comments": null,
+            "reference": "Gaia21a"
+        }
+    ],
+    "SourceTypes": [
+        {
+            "source_type": "M7.5",
+            "comments": "regime=optical",
+            "adopted": false,
+            "reference": "Phan05a"
+        },
+        {
+            "source_type": "companion",
+            "comments": "has_higher_mass_companion",
+            "adopted": false,
+            "reference": "UCS_24"
+        },
+        {
+            "source_type": "multiple_unresolved",
+            "comments": "Y: Phan06c",
+            "adopted": false,
+            "reference": "UCS_24"
+        }
+    ]
+}

@@ -1,0 +1,149 @@
+<!doctype html><html><head><meta charset='utf-8'>
+<title>Column Information: UltracoolSheet - FundamentalProperties.csv</title>
+<style>body{font-family:system-ui,sans-serif;max-width:1200px;margin:2em auto;padding:0 1em;}
+table{border-collapse:collapse;width:100%;}
+th,td{border:1px solid #ccc;padding:6px 10px;vertical-align:top;text-align:left;}
+th{background:#f4f4f4;} code{background:#f2f2f2;padding:1px 4px;border-radius:3px;}
+</style></head><body>
+<h1>Column Information: UltracoolSheet - FundamentalProperties.csv</h1>
+<ul>
+<li><b>File:</b> <code>UltracoolSheet - FundamentalProperties.csv</code></li>
+<li><b>Format:</b> csv</li>
+<li><b>Reader:</b> pandas</li>
+<li><b>Rows:</b> 1054</li>
+<li><b>Columns:</b> 114</li>
+</ul>
+<table><thead><tr><th>Column</th><th>Description</th><th>Units</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>unique object name that is identical to the one used in Main tab (from Triples+ tab description)</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>name_simbadable</code></td><td>SIMBAD-able name (which is true for most values in the name field, but not all) (from Main tab description)</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>ref_discovery</code></td><td>Reference code for discovery</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>flag</code></td><td>Literature flag(s) for the target, semicolon-delimited (see literature_flag in Main tab for the tag inventory).</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>ref_flag</code></td><td>Reference code for flag</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>age_category</code></td><td>Category assigned to the object regarding its age estimate, based on the approach described in Sanghi et al. (2023, ApJ, in press).   In brief:
+* BANYAN Sigma is used with the UCS astrometry to assess moving group membership. Objects with &gt;=90% membership probability are assigned to the group, with the string used in BANYAN Sigma (BPMG = beta Pic moving group, etc.) and a &quot;!&quot; appended to the string if full 6-d kinematic information is available (parallax, proper motion &amp; RV). Objects with membership probability of 80-90% are assigned to the group, with a &quot;?&quot; appended, which is also appended for objects whose &gt;=90% memberships rely on photometric distances or whose spectroscopic gravities are in conflict with such membership (FLD-G objects in &lt;100 Myr moving groups).
+* Objects with field membership assigned by BANYAN Sigma but with low-gravity spectra are assigned to the age category corresponding to their gravity classification.   
+* If there is an age estimate for the object on the basis of it belonging to the stellar multiple (i.e. it&#x27;s a companion to a higher mass star or in a binary system), then the name of the object is given here.  For these cases, we also list SFR/YMG information if relevant, so that this information is tracked (e.g. age_category can be used to select all objects in specific SFR/YMG), which such information separated by a semi-colon.    (For such semi-colon delimited entries, it&#x27;s the first item in the list that is adopted as the age.)
+* If there is ancillary age information in the literature in the flag column, this is considered as well, which can lead to the outcome which is in accord with the BANYAN Sigma information or in discord (which can lead to a &quot;?&quot; designation or not, based on a judgment call - see age_category_justification text below for more details).
+* Finally, all the strings in this column (ignoring the ? and ! suffixes) correspond to entries in the AgeValues tab, which gives the associated ages, uncertainties &amp; references. (from Main tab description)</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>age_category_justification</code></td><td>Justification for the assigned age_category value.  
+* &quot;UCS+BANYAN&quot; means assignment based on our BANYAN Sigma calculations using the UltracoolSheet astrometry.   (For objects that are placed in YMGs using old-objects photometric distances but whose memberships are not upheld using young-object photometric distances, these are assigned field membership and flagged with &quot;UCS_24(dphot)&quot; to highlight the inconsistency in the photometric distances.)
+* Citations are provided for objects with other memberships or spectroscopic gravities.   
+* &quot;system_age&quot; is listed for objects with individual age determinations (which are tabulated &amp; cited in the AgeValues tab).   
+* &quot;UCS_24&quot; means we needed to make a judgment call to reconcile multiple pieces of info (or no info at all).  
+* Note that for objects in star-forming regions (esp. USCO), we often defer to the literature membership even when not fully supported by the BANYAN Sigma results, since we did not do a complete examination of the literature associated with objects in these regions.  A more careful look at membership for these objects is warranted, beyond our large-scale analysis here. (from Main tab description)</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>ra_j2000_formula</code></td><td>same ra_j2000_formula as in the Main tab, populated using a VLOOKUP() formula (from Triples+ tab description)</td><td>deg</td><td><code>float64</code></td></tr>
+<tr><td><code>dec_j2000_formula</code></td><td>same dec_j2000_formula as in the Main tab, populated using a VLOOKUP() formula (from Triples+ tab description)</td><td>deg</td><td><code>float64</code></td></tr>
+<tr><td><code>source_j2000_formula</code></td><td>same source_j2000_formula as in the Main tab, populated using a VLOOKUP() formula (from Triples+ tab description)</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>designation_P1_formula</code></td><td>Pan-STARRS1 3π Survey DR2 designation, auto-generated from the PS1 DR2 coordinates. (Some objects with a designation were detected by Pan-STARRS1 but the photometry is of insufficient quality to appear in this table; see Best et al. 2018). (from Main tab description)</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>g_P1</code></td><td>g-band photometry from Pan-STARRS1 (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>gerr_P1</code></td><td>Uncertainty in g-band photometry from Pan-STARRS1. A value of -999 denotes robust PS1 detection for a companion but contaminated/unreliable photometry due to the brighter host star. (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_g_P1</code></td><td>Reference code for g_P1</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>r_P1</code></td><td>r-band photometry from Pan-STARRS1 (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>rerr_P1</code></td><td>Uncertainty in r-band photometry from Pan-STARRS1. A value of -999 denotes robust PS1 detection for a companion but contaminated/unreliable photometry due to the brighter host star. (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_r_P1</code></td><td>Reference code for r_P1</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>i_P1</code></td><td>i-band photometry from Pan-STARRS1 (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>ierr_P1</code></td><td>Uncertainty in i-band photometry from Pan-STARRS1. A value of -999 denotes robust PS1 detection for a companion but contaminated/unreliable photometry due to the brighter host star. (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_i_P1</code></td><td>Reference code for i_P1</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>z_P1</code></td><td>z-band photometry from Pan-STARRS1 (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>zerr_P1</code></td><td>Uncertainty in z-band photometry from Pan-STARRS1. A value of -999 denotes robust PS1 detection for a companion but contaminated/unreliable photometry due to the brighter host star. (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_z_P1</code></td><td>Reference code for z_P1</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>y_P1</code></td><td>y-band photometry from Pan-STARRS1 (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>yerr_P1</code></td><td>Uncertainty in y-band photometry from Pan-STARRS1. A value of -999 denotes robust PS1 detection for a companion but contaminated/unreliable photometry due to the brighter host star. (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_y_P1</code></td><td>Reference code for y_P1</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>designation_2mass</code></td><td>2MASS designation (from Main tab description)</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>BP_Gaia</code></td><td>BP-band photometry from Gaia for the Object itself (if available) (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>BPerr_Gaia</code></td><td>Uncertainty in BP_Gaia (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>G_Gaia</code></td><td>G-band photometry from Gaia for the Object itself (if available) (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>Gerr_Gaia</code></td><td>Uncertainty in G_Gaia (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>RP_Gaia</code></td><td>RP-band photometry from Gaia for the Object itself (if available) (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>RPerr_Gaia</code></td><td>Uncertainty in RP_Gaia (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_photom_Gaia</code></td><td>Reference code for photom_Gaia</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>J_2MASS</code></td><td>J-band photometry from 2MASS (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>Jerr_2MASS</code></td><td>Uncertainty in J-band photometry from 2MASS. NaN indicates that J_2MASS is an upper limit. (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_J_2MASS</code></td><td>Reference code for J_2MASS</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>H_2MASS</code></td><td>H-band photometry from 2MASS (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>Herr_2MASS</code></td><td>Uncertainty in H-band photometry from 2MASS. NaN indicates that H_2MASS is an upper limit. (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_H_2MASS</code></td><td>Reference code for H_2MASS</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>Ks_2MASS</code></td><td>Ks-band photometry from 2MASS. Contains a handful of Ks magnitudes from instruments other than the 2MASS cameras. (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>Kserr_2MASS</code></td><td>Uncertainty in Ks-band photometry from 2MASS. NaN indicates that Ks_2MASS is an upper limit. Contains a handful of Ks magnitude uncertainties from instruments other than the 2MASS cameras. (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_Ks_2MASS</code></td><td>Reference code for Ks_2MASS</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>designation_ukidss</code></td><td>UKIDSS survey designation.</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>J_ukidss</code></td><td>J-band photometry from UKIDSS.</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>Jerr_ukidss</code></td><td>Uncertainty in UKIDSS J-band photometry.</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>H_ukidss</code></td><td>H-band photometry from UKIDSS.</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>Herr_ukidss</code></td><td>Uncertainty in UKIDSS H-band photometry.</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>K_ukidss</code></td><td>K-band photometry from UKIDSS.</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>Kerr_ukidss</code></td><td>Uncertainty in UKIDSS K-band photometry.</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>J_MKO</code></td><td>J-band photometry in MKO system (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>Jerr_MKO</code></td><td>Uncertainty in J-band photometry in MKO system. NaN indicates that J_MKO is an upper limit. (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_J_MKO</code></td><td>Reference code for J_MKO</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>H_MKO</code></td><td>H-band photometry in MKO system (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>Herr_MKO</code></td><td>Uncertainty in H-band photometry in MKO system. NaN indicates that H_MKO is an upper limit. (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_H_MKO</code></td><td>Reference code for H_MKO</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>K_MKO</code></td><td>K-band photometry in MKO system (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>Kerr_MKO</code></td><td>Uncertainty in K-band photometry in MKO system. NaN indicates that K_MKO is an upper limit. (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_K_MKO</code></td><td>Reference code for K_MKO</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>designation_WISE</code></td><td>CatWISE2020 designation if available, else AllWISE designation (from Main tab description)</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>W1</code></td><td>W1-band photometry from CatWISE (w1mpro) if available, else AllWISE (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>W1err</code></td><td>Uncertainty in W1-band photometry. NaN indicates that W1 is an upper limit. (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_W1</code></td><td>Reference code for W1</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>W2</code></td><td>W2-band photometry from CatWISE (w2mpro) if available, else AllWISE (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>W2err</code></td><td>Uncertainty in W2-band photometry. NaN indicates that W2 is an upper limit. (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_W2</code></td><td>Reference code for W2</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>W3</code></td><td>W3-band photometry from AllWISE (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>W3err</code></td><td>Uncertainty in W3-band photometry. NaN indicates that W3 is an upper limit. (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_W3</code></td><td>Reference code for W3</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>W4</code></td><td>W4-band photometry from AllWISE (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>W4err</code></td><td>Uncertainty in W4-band photometry. NaN indicates that W4 is an upper limit. (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_W4</code></td><td>Reference code for W4</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>ch1</code></td><td>Spitzer [3.6]-band photometry (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>ch1err</code></td><td>Uncertainty in Spitzer [3.6]-band photometry (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>ch2</code></td><td>Spitzer [4.5]-band photometry (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>ch2err</code></td><td>Uncertainty in Spitzer [4.5]-band photometry (from Main tab description)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_Spitzer</code></td><td>Reference code for Spitzer</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>plx_formula</code></td><td>Final adopted parallax; preference order is plx_DR3/DR2, then the most precise of [plx_lit, plx_UKIRT, plx_P1], excluding plx_P1 measurements with plx_P1/eplx_P1 &lt; 5 (from Main tab description)</td><td>mas</td><td><code>float64</code></td></tr>
+<tr><td><code>plxerr_formula</code></td><td>Uncertainty in plx_formula (from Main tab description)</td><td>mas</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_plx_formula</code></td><td>Reference code for plx_formula</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>grav_opt</code></td><td>Optical gravity classification: beta, gamma, delta for increasingly low gravity (from Main tab description)</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>ref_grav_opt</code></td><td>Reference code for grav_opt</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>grav_ir</code></td><td>NIR gravity classification: FLD-G, INT-G, VL-G; or beta, gamma, delta (from Main tab description)</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>ref_grav_ir</code></td><td>Reference code for grav_ir</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>spt_opt</code></td><td>Optical spectral type classification (uncertainties are assumed to be 0.5 subtypes, an appended &quot;:&quot; implies an uncertainty of 1 subtype, and an appended &quot;::&quot; implies an uncertainty of 2 subtype) (from Main tab description)</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>ref_spt_opt</code></td><td>Reference code for spt_opt</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>spt_ir</code></td><td>NIR spectral type classification (uncertainties are assumed to be 0.5 subtypes, an appended &quot;:&quot; implies an uncertainty of 1 subtype, and an appended &quot;::&quot; implies an uncertainty of 2 subtype) (from Main tab description)</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>ref_spt_ir</code></td><td>Reference code for spt_ir</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>sptnum_opt_formula</code></td><td>Numerical optical spectral type (M6=6, L0=10, T0=20; negative numbers indicate subdwarfs) (from Main tab description)</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>sptnum_ir_formula</code></td><td>Numerical NIR spectral type (M6=6, L0=10, T0=20; negative numbers indicate subdwarfs) (from Main tab description)</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>sptnum_formula</code></td><td>Adopted numerical spectral type (when both optical and NIR types are available, chooses optical types for M and L dwarfs and NIR types for T dwarfs) (from Main tab description)</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>dist_formula</code></td><td>same dist_formula as in the Main tab, populated using a VLOOKUP() formula (from Triples+ tab description)</td><td>pc</td><td><code>float64</code></td></tr>
+<tr><td><code>disterr_formula</code></td><td>same disterr_formula as in the Main tab, populated using a VLOOKUP() formula (from Triples+ tab description)</td><td>pc</td><td><code>float64</code></td></tr>
+<tr><td><code>dist_formula_source</code></td><td>same dist_formula_source as in the Main tab, populated using a VLOOKUP() formula (from Triples+ tab description)</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>spex_slit_size</code></td><td>IRTF/SpeX slit size used to collect the object&#x27;s SpeX Prism spectra</td><td>arcsec</td><td><code>float64</code></td></tr>
+<tr><td><code>spex_prism_snr</code></td><td>Median signal-to-noise ratio (S/N) of the SpeX Prism spectrum for the standard IR bandpasses and also for two wavelength regions free of methane absorption (H_blue = 1.49–1.63 microns and K_blue = 2.03–2.20 microns), which are relevant for T-dwarf spectra. The S/N are presented in the following order: Y, J, H, H_blue, K, K_blue</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>spex_prism_ref</code></td><td>Reference for the object&#x27;s SpeX Prism spectrum</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>best_fit_atmo_model_name</code></td><td>Atmospheric model that best fits an object&#x27;s optical to mid-infrared spectral energy distribution. (See Section 4 of Sanghi et al. 2023).</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>reduced_chi2_best_fit</code></td><td>Reduced chi-square for the best-fit atmospheric model spectrum to an objects optical to mid-infrared spectral energy distribution.</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>teff_atmo</code></td><td>Atmospheric model-derived effective temperature</td><td>K</td><td><code>int64</code></td></tr>
+<tr><td><code>radius_atmo</code></td><td>Atmospheric model-derived radius</td><td>Rjup</td><td><code>float64</code></td></tr>
+<tr><td><code>logg_atmo</code></td><td>Atmospheric model-derived surface gravity</td><td>dex</td><td><code>float64</code></td></tr>
+<tr><td><code>log_lbol_lsun</code></td><td>Bolometric luminosity</td><td>dex</td><td><code>float64</code></td></tr>
+<tr><td><code>log_lbol_lsun_err</code></td><td>Uncertainty in bolometric luminosity</td><td>dex</td><td><code>float64</code></td></tr>
+<tr><td><code>lbol_flag</code></td><td>TRUE for objects with reduced_chi2_best_fit &gt; 50. (See Section 5.2 of Sanghi et al. 2023).</td><td>bool</td><td><code>bool</code></td></tr>
+<tr><td><code>evo_model_name</code></td><td>Evolutionary model used to estimate fundamental parameters using Bayesian rejection sampling. (See Section 7 of Sanghi et al. 2023)</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>teff_evo</code></td><td>Evolutionary model-derived effective temperature</td><td>K</td><td><code>int64</code></td></tr>
+<tr><td><code>teff_evo_err</code></td><td>Uncertainty in the evolutionary model-derived effective temperature</td><td>K</td><td><code>int64</code></td></tr>
+<tr><td><code>radius_evo</code></td><td>Evolutionary model-derived radius</td><td>Rjup</td><td><code>float64</code></td></tr>
+<tr><td><code>radius_evo_err</code></td><td>Uncertainty in the evolutionary model-derived radius</td><td>Rjup</td><td><code>float64</code></td></tr>
+<tr><td><code>mass_evo</code></td><td>Evolutionary model-derived mass</td><td>Mjup</td><td><code>float64</code></td></tr>
+<tr><td><code>mass_evo_err</code></td><td>Uncertainty in the evolutionary model-derived mass</td><td>Mjup</td><td><code>float64</code></td></tr>
+<tr><td><code>logg_evo</code></td><td>Evolutionary model-derived surface gravity</td><td>dex</td><td><code>float64</code></td></tr>
+<tr><td><code>logg_evo_err</code></td><td>Uncertainty in the evolutionary model-derived surface gravity</td><td>dex</td><td><code>float64</code></td></tr>
+</tbody></table>
+<h2>Notes</h2><ul>
+<li>Source: raw-data/UltracoolSheet - FundamentalProperties.csv</li>
+<li>Descriptions and units enriched from raw-data/UltracoolSheet - README.csv (tab: FundamentalProperties).</li>
+<li>UltracoolSheet sentinel handling: `null` and `NaN` treated as missing (pandas NA).</li>
+<li>String columns display as `str` (pandas object dtype).</li>
+<li>4 numeric column(s) with no units in README (likely dimensionless flags/counts): `sptnum_opt_formula`, `sptnum_ir_formula`, `sptnum_formula`, `reduced_chi2_best_fit`.</li>
+</ul>
+</body></html>

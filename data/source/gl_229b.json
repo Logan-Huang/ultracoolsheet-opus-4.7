@@ -1,105 +1,366 @@
 {
     "Sources": [
         {
-            "source": "Gl 229b",
-            "ra_deg": 92.6442,
-            "dec_deg": -21.8646,
+            "source": "Gl 229B",
+            "ra_deg": 92.645,
+            "dec_deg": -21.8667,
             "epoch_year": 2000.0,
             "equinox": "J2000",
-            "reference": "Naka95",
+            "reference": "Naka95b",
             "other_references": null,
-            "comments": null
+            "comments": "Located 7.78+/-0.1\" @ 163+/-1 deg from Gl 229A on 10/29/1994 (Naka95b)."
         }
     ],
     "CompanionParameters": [
         {
-            "companion": "Gl 229",
-            "parameter": "age",
-            "value": 3.8,
-            "error": 0.5,
-            "unit": "Gyr",
+            "companion": "Gl 229B Bab",
+            "parameter": "K_MKO_pri",
+            "value": 14.78,
+            "error": 0.05,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "mag",
             "comments": null,
-            "reference": "Gaid23"
+            "reference": "Legg02b"
+        },
+        {
+            "companion": "Gl 229B Bab",
+            "parameter": "K_MKO_sec",
+            "value": 15.6,
+            "error": 0.07,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "mag",
+            "comments": null,
+            "reference": "Legg02b"
+        },
+        {
+            "companion": "Gl 229B Bab",
+            "parameter": "delta_K_MKO",
+            "value": 0.82,
+            "error": 0.07,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "mag",
+            "comments": null,
+            "reference": "Xuan24"
+        },
+        {
+            "companion": "Gl 229B Bab",
+            "parameter": "separation_au",
+            "value": 0.0409,
+            "error": 0.00029,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "AU",
+            "comments": null,
+            "reference": "UCS_24"
         }
     ],
     "CompanionRelationships": [
         {
-            "companion": "Gl 229",
-            "relationship": "Child",
-            "projected_separation_arcsec": null,
-            "projected_separation_error": null,
-            "comments": null,
-            "reference": "Naka95",
+            "companion": "Gl 229B Bab",
+            "relationship": "interf;SB2",
+            "projected_separation_arcsec": 7.1,
+            "projected_separation_error": 0.05,
+            "projected_separation_error_upper": null,
+            "projected_separation_error_lower": null,
+            "comments": "epoch_bin=2023-12-30",
+            "reference": "Xuan24",
             "other_companion_names": null
         }
     ],
     "ModeledParameters": [
         {
-            "parameter": "age",
-            "value": 3.8,
-            "error": 0.5,
-            "unit": "Gyr",
+            "model": "BANYAN_Sigma",
+            "parameter": "banyan_sigma_max_prob_young",
+            "value": 0.0,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "",
             "comments": null,
-            "reference": "Gaid23"
+            "reference": "UCS_24",
+            "adopted": false
         },
         {
-            "parameter": "mass",
-            "value": 33.5,
-            "error": 0.3,
-            "unit": "M_jup",
-            "comments": "Data for WISE 1049A",
-            "reference": "Chen24"
+            "model": "Gaia",
+            "parameter": "RUWE_Gaia",
+            "value": 1.013,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "",
+            "comments": null,
+            "reference": "Gaia23",
+            "adopted": false
+        },
+        {
+            "model": "Gaia",
+            "parameter": "nep_Gaia",
+            "value": 26.0,
+            "error": null,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "",
+            "comments": null,
+            "reference": "Gaia23",
+            "adopted": false
+        },
+        {
+            "model": "UCS_BANYAN",
+            "parameter": "age",
+            "value": 2.45,
+            "error": null,
+            "error_upper": 0.2,
+            "error_lower": 0.2,
+            "unit": "Gyr",
+            "comments": "age_category=Gl 229B",
+            "reference": "UCS_24",
+            "adopted": true
+        },
+        {
+            "model": "UCS_parallax",
+            "parameter": "distance_plx",
+            "value": 5.7612,
+            "error": 0.0006,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "pc",
+            "comments": null,
+            "reference": "UCS_24",
+            "adopted": false
+        },
+        {
+            "model": "UCS_photometric",
+            "parameter": "distance",
+            "value": 5.7612,
+            "error": 0.0006,
+            "error_upper": null,
+            "error_lower": null,
+            "unit": "pc",
+            "comments": "dist_plx_formula",
+            "reference": "UCS_24",
+            "adopted": true
         }
     ],
     "Names": [
         {
-            "other_name": "Gl 229b"
+            "other_name": "** NAJ    1B"
         },
         {
-            "other_name": "HD 42581b"
+            "other_name": "8pc 173.19B"
+        },
+        {
+            "other_name": "GJ   229 B"
+        },
+        {
+            "other_name": "Gaia DR2 2940856402123426304"
+        },
+        {
+            "other_name": "Gaia DR3 2940856402123426304"
+        },
+        {
+            "other_name": "Gl 229B"
+        },
+        {
+            "other_name": "HD  42581B"
+        },
+        {
+            "other_name": "J0610-2152B"
+        },
+        {
+            "other_name": "WDS J06106-2152B"
+        },
+        {
+            "other_name": "[B2006] J061035.1-215117"
+        }
+    ],
+    "Parallaxes": [
+        {
+            "parallax_mas": 173.19,
+            "parallax_error": 1.12,
+            "parallax_error_upper": null,
+            "parallax_error_lower": null,
+            "adopted": false,
+            "comments": null,
+            "reference": "Fahe12"
+        },
+        {
+            "parallax_mas": 173.574,
+            "parallax_error": 0.017,
+            "parallax_error_upper": null,
+            "parallax_error_lower": null,
+            "adopted": true,
+            "comments": null,
+            "reference": "Gaia23"
+        },
+        {
+            "parallax_mas": 173.81,
+            "parallax_error": 0.99,
+            "parallax_error_upper": null,
+            "parallax_error_lower": null,
+            "adopted": false,
+            "comments": null,
+            "reference": "VanL07"
+        }
+    ],
+    "Photometry": [
+        {
+            "band": "MKO/NSFCam.Lp",
+            "magnitude": 12.24,
+            "magnitude_error": 0.05,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "IRTF",
+            "epoch": null,
+            "comments": null,
+            "reference": "Goli04a",
+            "regime": "nir"
+        },
+        {
+            "band": "MKO/NSFCam.Mp",
+            "magnitude": 11.74,
+            "magnitude_error": 0.11,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "IRTF",
+            "epoch": null,
+            "comments": null,
+            "reference": "Goli04a",
+            "regime": "nir"
+        },
+        {
+            "band": "UKIRT/WFCAM.H",
+            "magnitude": 14.36,
+            "magnitude_error": 0.05,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "UKIRT",
+            "epoch": null,
+            "comments": null,
+            "reference": "Legg02b",
+            "regime": "nir"
+        },
+        {
+            "band": "UKIRT/WFCAM.J",
+            "magnitude": 14.01,
+            "magnitude_error": 0.05,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "UKIRT",
+            "epoch": null,
+            "comments": null,
+            "reference": "Legg02b",
+            "regime": "nir"
+        },
+        {
+            "band": "UKIRT/WFCAM.K",
+            "magnitude": 14.36,
+            "magnitude_error": 0.05,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "UKIRT",
+            "epoch": null,
+            "comments": null,
+            "reference": "Legg02b",
+            "regime": "nir"
+        },
+        {
+            "band": "UKIRT/WFCAM.Y",
+            "magnitude": 15.17,
+            "magnitude_error": 0.1,
+            "magnitude_error_upper": null,
+            "magnitude_error_lower": null,
+            "telescope": "UKIRT",
+            "epoch": null,
+            "comments": null,
+            "reference": "Legg02b",
+            "regime": "nir"
         }
     ],
     "ProperMotions": [
         {
-            "pm_ra": -137.14,
-            "pm_dec": -714.17,
-            "pm_ra_error": 0.52,
-            "pm_dec_error": 0.79,
-            "adopted": true,
+            "pm_ra": -137.0,
+            "pm_ra_error": 0.9,
+            "pm_ra_error_upper": null,
+            "pm_ra_error_lower": null,
+            "pm_dec": -714.1,
+            "pm_dec_error": 0.6,
+            "pm_dec_error_upper": null,
+            "pm_dec_error_lower": null,
+            "adopted": false,
             "comments": null,
-            "reference": "vanL07"
-        }
-    ],
-    "RotationalParameters": [
-        {
-            "period_hr": 6.94,
-            "period_error": null,
-            "v_sin_i_kms": null,
-            "v_sin_i_error": null,
-            "inclination": null,
-            "inclination_error": null,
-            "adopted": null,
-            "comments": "Data for WISE 1049A",
-            "reference": "Apai21"
+            "reference": "Fahe09"
         },
         {
-            "period_hr": 7.0,
-            "period_error": null,
-            "v_sin_i_kms": 27.2,
-            "v_sin_i_error": 4.1,
-            "inclination": 69.0,
-            "inclination_error": 28.0,
-            "adopted": null,
-            "comments": "Data for WISE 1049A",
-            "reference": "Chen24"
+            "pm_ra": -135.692,
+            "pm_ra_error": 0.011,
+            "pm_ra_error_upper": null,
+            "pm_ra_error_lower": null,
+            "pm_dec": -719.178,
+            "pm_dec_error": 0.017,
+            "pm_dec_error_upper": null,
+            "pm_dec_error_lower": null,
+            "adopted": true,
+            "comments": null,
+            "reference": "Gaia23"
+        },
+        {
+            "pm_ra": -137.14,
+            "pm_ra_error": 0.52,
+            "pm_ra_error_upper": null,
+            "pm_ra_error_lower": null,
+            "pm_dec": -714.17,
+            "pm_dec_error": 0.79,
+            "pm_dec_error_upper": null,
+            "pm_dec_error_lower": null,
+            "adopted": false,
+            "comments": null,
+            "reference": "VanL07"
+        }
+    ],
+    "RadialVelocities": [
+        {
+            "rv_kms": 4.734,
+            "rv_error": 0.0006,
+            "rv_error_upper": null,
+            "rv_error_lower": null,
+            "adopted": true,
+            "comments": null,
+            "reference": "Soub18"
         }
     ],
     "SourceTypes": [
         {
-            "source_type": "T7",
+            "source_type": "Best21_vollim",
             "comments": null,
-            "adopted": null,
-            "reference": "Burg06"
+            "adopted": false,
+            "reference": "UCS_24"
+        },
+        {
+            "source_type": "Best24_vollim",
+            "comments": null,
+            "adopted": false,
+            "reference": "UCS_24"
+        },
+        {
+            "source_type": "T7 pec",
+            "comments": "regime=nir",
+            "adopted": false,
+            "reference": "Burg06b"
+        },
+        {
+            "source_type": "companion",
+            "comments": "has_higher_mass_companion",
+            "adopted": false,
+            "reference": "UCS_24"
+        },
+        {
+            "source_type": "multiple_unresolved",
+            "comments": "Y: Xuan24",
+            "adopted": false,
+            "reference": "UCS_24"
         }
     ]
 }

@@ -1,0 +1,129 @@
+<!doctype html><html><head><meta charset='utf-8'>
+<title>Column Information: UltracoolSheet - Binaries.csv</title>
+<style>body{font-family:system-ui,sans-serif;max-width:1200px;margin:2em auto;padding:0 1em;}
+table{border-collapse:collapse;width:100%;}
+th,td{border:1px solid #ccc;padding:6px 10px;vertical-align:top;text-align:left;}
+th{background:#f4f4f4;} code{background:#f2f2f2;padding:1px 4px;border-radius:3px;}
+</style></head><body>
+<h1>Column Information: UltracoolSheet - Binaries.csv</h1>
+<ul>
+<li><b>File:</b> <code>UltracoolSheet - Binaries.csv</code></li>
+<li><b>Format:</b> csv</li>
+<li><b>Reader:</b> pandas</li>
+<li><b>Rows:</b> 177</li>
+<li><b>Columns:</b> 104</li>
+</ul>
+<table><thead><tr><th>Column</th><th>Description</th><th>Units</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>name</code></td><td>unique object name that is identical to the one used in Main tab</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>nblank_bin</code></td><td>Number of blank cells in the Binaries tab for this object.</td><td>&mdash;</td><td><code>int64</code></td></tr>
+<tr><td><code>ra_j2000_formula</code></td><td>same ra_j2000_formula as in the Main tab, populated using a VLOOKUP() formula</td><td>deg</td><td><code>float64</code></td></tr>
+<tr><td><code>dec_j2000_formula</code></td><td>same dec_j2000_formula as in the Main tab, populated using a VLOOKUP() formula</td><td>deg</td><td><code>float64</code></td></tr>
+<tr><td><code>source_j2000_formula</code></td><td>same source_j2000_formula as in the Main tab, populated using a VLOOKUP() formula</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>multiplesystem_unresolved_in_this_table</code></td><td>same multiplesystem_unresolved_in_this_table as in the Main tab, populated using a VLOOKUP() formula</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>designation_binary</code></td><td>string that describes the pair of objects in this row (e.g., AB for a free-floating binary; BC or Bab for a pair of objects in a hierarchical triple; etc.)</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>type_binary</code></td><td>one or more strings indicating the evidence that this is a binary: visual = spatially resolved via imaging; astrom = astrometrically variable in combined-light imaging; accel = 7-parameter fit in Gaia; interf = resolved via interferometric imaging; single-lined RV variable (SB1); double-lined spectrum (SB2); eclipsing binary (EB)</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>DeltaY_MKO</code></td><td>Y-band (MKO system) magnitude difference of the two components (secondary minus primary)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>DeltaYerr_MKO</code></td><td>uncertainty in DeltaY_MKO</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_DeltaY_MKO</code></td><td>reference for DeltaY_MKO</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>DeltaJ_MKO</code></td><td>J-band (MKO system) magnitude difference of the two components (secondary minus primary)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>DeltaJerr_MKO</code></td><td>uncertainty in DeltaJ_MKO</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_DeltaJ_MKO</code></td><td>reference for DeltaJ_MKO</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>DeltaH_MKO</code></td><td>H-band (MKO system) magnitude difference of the two components (secondary minus primary)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>DeltaHerr_MKO</code></td><td>uncertainty in DeltaH_MKO</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_DeltaH_MKO</code></td><td>reference for DeltaH_MKO</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>DeltaK_MKO</code></td><td>K-band (MKO system) magnitude difference of the two components (secondary minus primary)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>DeltaKerr_MKO</code></td><td>uncertainty in DeltaK_MKO</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_DeltaK_MKO</code></td><td>reference for DeltaK_MKO</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>DeltaLp_MKO</code></td><td>L&#x27;-band (MKO system) magnitude difference of the two components (secondary minus primary)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>DeltaLperr_MKO</code></td><td>uncertainty in DeltaLp_MKO</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_DeltaLp_MKO</code></td><td>reference for DeltaLp_MKO</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>DeltaJ_2MASS</code></td><td>J-band (2MASS system) magnitude difference of the two components (secondary minus primary)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>DeltaJerr_2MASS</code></td><td>uncertainty in DeltaJ_2MASS</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_DeltaJ_2MASS</code></td><td>reference for DeltaJ_2MASS</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>DeltaH_2MASS</code></td><td>H-band (2MASS system) magnitude difference of the two components (secondary minus primary)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>DeltaHerr_2MASS</code></td><td>uncertainty in DeltaH_2MASS</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_DeltaH_2MASS</code></td><td>reference for DeltaH_2MASS</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>DeltaKs_2MASS</code></td><td>Ks-band (2MASS system) magnitude difference of the two components (secondary minus primary)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>DeltaKserr_2MASS</code></td><td>uncertainty in DeltaKs_2MASS</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_DeltaKs_2MASS</code></td><td>reference for DeltaKs_2MASS</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>DeltaF814W</code></td><td>HST F814W-band magnitude difference of the two components (secondary minus primary)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>DeltaF814Werr</code></td><td>uncertainty in DeltaF814W</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_DeltaF814W</code></td><td>reference for DeltaF814W</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>DeltaF850LP</code></td><td>HST F850LP-band magnitude difference of the two components (secondary minus primary)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>DeltaF850LPerr</code></td><td>uncertainty in DeltaF850LP</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_DeltaF850LP</code></td><td>reference for DeltaF850LP</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>DeltaF110W</code></td><td>HST/NICMOS F110W-band magnitude difference of the two components (secondary minus primary)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>DeltaF110Werr</code></td><td>uncertainty in DeltaF110W</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_DeltaF110W</code></td><td>reference for DeltaF110W</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>DeltaF170M</code></td><td>HST/NICMOS F170M-band magnitude difference of the two components (secondary minus primary)</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>DeltaF170Merr</code></td><td>uncertainty in DeltaF170M</td><td>mag</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_DeltaF170M</code></td><td>reference for DeltaF170M</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>spt_pri</code></td><td>spectral type classification of primary component</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>spt_sec</code></td><td>spectral type classification of secondary component</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>sptnum_pri</code></td><td>numerical spectral type of primary (M6=6, L0=10, T0=20; negative numbers indicate subdwarfs)</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>sptnumerr_pri</code></td><td>uncertainty in sptnum_pri</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>sptnum_sec</code></td><td>numerical spectral type of secondary (M6=6, L0=10, T0=20; negative numbers indicate subdwarfs)</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>sptnumerr_sec</code></td><td>uncertainty in sptnum_sec</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>spt_method_bin</code></td><td>Reference for resolved spectral type classifications: Opt-direct (directly measured from optical spectra); IR-decomp (derived from IR template spectra; usually constrained by photometry); etc.</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>ref_spt_bin</code></td><td>Wavelength range and method used to derive the spectral types spt_pri and  spt_sec. Opt (optical) or IR (near-infrared). Methods: absmag = estimated from spectral type--absolute magnitude relation(s), direct = measurement of a spatially resolved spectrum, decomp = spectral decomposition of an integrated-light spectrum (with or without resolved photometry as additional input), twin = assumption that the component spectral types are identical based on existing resolved photometry.</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>grav_pri</code></td><td>surface gravity classification of primary component</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>grav_sec</code></td><td>surface gravity classification of secondary component</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>ref_grav_bin</code></td><td>Reference for resolved surface gravity classifications</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>sep_bin</code></td><td>separation of the binary at epoch_bin, usually the discovery epoch</td><td>mas</td><td><code>float64</code></td></tr>
+<tr><td><code>seperr_bin</code></td><td>uncertainty in sep_bin</td><td>mas</td><td><code>float64</code></td></tr>
+<tr><td><code>epoch_bin</code></td><td>epoch of the quoted separation measurement</td><td>UT</td><td><code>str</code></td></tr>
+<tr><td><code>ref_epoch_bin</code></td><td>Reference for the quoted separation measurement</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>orbitqual_dlogM</code></td><td>orbit quality metric: delta(log(Mtot)) = difference between the top and bottom of the 1-sigma interval of the measured a^3/P^2 (i.e., the error in Mtot excluding the uncertainty due to parallax) [colorized by quality level: good, marginal, poor]</td><td>dex</td><td><code>float64</code></td></tr>
+<tr><td><code>orbitqual_de</code></td><td>orbit quality metric: delta(e) = difference between the top and bottom of the 1-sigma interval of the measured eccentricity [colorized by quality level: good, marginal, poor]</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>orbitqual_dtobs</code></td><td>orbit quality metric: Delta(t_obs)/P = fraction of the orbital period that the orbit observations cover (P is the median orbital period) [colorized by quality level: good, marginal, poor]</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>orbitqual_status_formula</code></td><td>final assessment of the orbit quality (good, marginal, or poor) based on the above three metrics and using the same decision tree as in Dupuy &amp; Liu (2017)</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>ref_orbit_bin</code></td><td>reference for the orbit fit used to compute the quality metrics</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>dist_formula</code></td><td>same dist_formula as in the Main tab, populated using a VLOOKUP() formula</td><td>pc</td><td><code>float64</code></td></tr>
+<tr><td><code>disterr_formula</code></td><td>same disterr_formula as in the Main tab, populated using a VLOOKUP() formula</td><td>pc</td><td><code>float64</code></td></tr>
+<tr><td><code>dist_formula_source</code></td><td>same dist_formula_source as in the Main tab, populated using a VLOOKUP() formula</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>sepAU_bin_formula</code></td><td>separation of the binary at epoch_bin (usually the discovery epoch) computed using dist_formula</td><td>AU</td><td><code>float64</code></td></tr>
+<tr><td><code>sepAUerr_bin_formula</code></td><td>uncertainty in sepAU_bin_formula</td><td>AU</td><td><code>float64</code></td></tr>
+<tr><td><code>Y_MKO_pri_formula</code></td><td>Y-band (MKO system) magnitude of the primary component, computed using Y_MKO from the Main tab and DeltaY_MKO in this tab</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>Yerr_MKO_pri_formula</code></td><td>uncertainty in Y_MKO_pri_formula</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>Y_MKO_sec_formula</code></td><td>Y-band (MKO system) magnitude of the secondary component, computed using Y_MKO from the Main tab and DeltaY_MKO in this tab</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>Yerr_MKO_sec_formula</code></td><td>uncertainty in Y_MKO_sec_formula</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_Y_MKO_bin_formula</code></td><td>references for values used in computing resolved Y-band (MKO system) magnitudes</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>J_MKO_pri_formula</code></td><td>J-band (MKO system) magnitude of the primary component, computed using J_MKO from the Main tab and DeltaJ_MKO in this tab</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>Jerr_MKO_pri_formula</code></td><td>uncertainty in J_MKO_pri_formula</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>J_MKO_sec_formula</code></td><td>J-band (MKO system) magnitude of the secondary component, computed using J_MKO from the Main tab and DeltaJ_MKO in this tab</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>Jerr_MKO_sec_formula</code></td><td>uncertainty in J_MKO_sec_formula</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_J_MKO_bin_formula</code></td><td>references for values used in computing resolved J-band (MKO system) magnitudes</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>H_MKO_pri_formula</code></td><td>H-band (MKO system) magnitude of the primary component, computed using H_MKO from the Main tab and DeltaH_MKO in this tab</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>Herr_MKO_pri_formula</code></td><td>uncertainty in H_MKO_pri_formula</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>H_MKO_sec_formula</code></td><td>H-band (MKO system) magnitude of the secondary component, computed using H_MKO from the Main tab and DeltaH_MKO in this tab</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>Herr_MKO_sec_formula</code></td><td>uncertainty in H_MKO_sec_formula</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_H_MKO_bin_formula</code></td><td>references for values used in computing resolved H-band (MKO system) magnitudes</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>K_MKO_pri_formula</code></td><td>K-band (MKO system) magnitude of the primary component, computed using K_MKO from the Main tab and DeltaK_MKO in this tab</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>Kerr_MKO_pri_formula</code></td><td>uncertainty in K_MKO_pri_formula</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>K_MKO_sec_formula</code></td><td>K-band (MKO system) magnitude of the secondary component, computed using K_MKO from the Main tab and DeltaK_MKO in this tab</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>Kerr_MKO_sec_formula</code></td><td>uncertainty in K_MKO_sec_formula</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_K_MKO_bin_formula</code></td><td>references for values used in computing resolved K-band (MKO system) magnitudes</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>J_2MASS_pri_formula</code></td><td>J-band (2MASS system) magnitude of the primary component, computed using J_2MASS from the Main tab and DeltaJ_2MASS in this tab</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>Jerr_2MASS_pri_formula</code></td><td>uncertainty in J_2MASS_pri_formula</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>J_2MASS_sec_formula</code></td><td>J-band (2MASS system) magnitude of the secondary component, computed using J_2MASS from the Main tab and DeltaJ_2MASS in this tab</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>Jerr_2MASS_sec_formula</code></td><td>uncertainty in J_2MASS_sec_formula</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_J_2MASS_bin_formula</code></td><td>references for values used in computing resolved J-band (2MASS system) magnitudes</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>H_2MASS_pri_formula</code></td><td>H-band (2MASS system) magnitude of the primary component, computed using H_2MASS from the Main tab and DeltaH_2MASS in this tab</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>Herr_2MASS_pri_formula</code></td><td>uncertainty in H_2MASS_pri_formula</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>H_2MASS_sec_formula</code></td><td>H-band (2MASS system) magnitude of the secondary component, computed using H_2MASS from the Main tab and DeltaH_2MASS in this tab</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>Herr_2MASS_sec_formula</code></td><td>uncertainty in H_2MASS_sec_formula</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_H_2MASS_bin_formula</code></td><td>references for values used in computing resolved H-band (2MASS system) magnitudes</td><td>&mdash;</td><td><code>str</code></td></tr>
+<tr><td><code>Ks_2MASS_pri_formula</code></td><td>Ks-band (2MASS system) magnitude of the primary component, computed using Ks_2MASS from the Main tab and DeltaKs_2MASS in this tab</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>Kserr_2MASS_pri_formula</code></td><td>uncertainty in Ks_2MASS_pri_formula</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>Ks_2MASS_sec_formula</code></td><td>Ks-band (2MASS system) magnitude of the secondary component, computed using Ks_2MASS from the Main tab and DeltaKs_2MASS in this tab</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>Kserr_2MASS_sec_formula</code></td><td>uncertainty in Ks_2MASS_sec_formula</td><td>&mdash;</td><td><code>float64</code></td></tr>
+<tr><td><code>ref_Ks_2MASS_bin_formula</code></td><td>references for values used in computing resolved Ks-band (2MASS system) magnitudes</td><td>&mdash;</td><td><code>str</code></td></tr>
+</tbody></table>
+<h2>Notes</h2><ul>
+<li>Source: raw-data/UltracoolSheet - Binaries.csv</li>
+<li>Descriptions and units enriched from raw-data/UltracoolSheet - README.csv (tab: Binaries).</li>
+<li>UltracoolSheet sentinel handling: `null` and `NaN` treated as missing (pandas NA).</li>
+<li>String columns display as `str` (pandas object dtype).</li>
+<li>34 numeric column(s) with no units in README (likely dimensionless flags/counts): `sptnum_pri`, `sptnumerr_pri`, `sptnum_sec`, `sptnumerr_sec`, `orbitqual_de`, `orbitqual_dtobs`, `Y_MKO_pri_formula`, `Yerr_MKO_pri_formula`, `Y_MKO_sec_formula`, `Yerr_MKO_sec_formula`, `J_MKO_pri_formula`, `Jerr_MKO_pri_formula`, `J_MKO_sec_formula`, `Jerr_MKO_sec_formula`, `H_MKO_pri_formula` ....</li>
+</ul>
+</body></html>
